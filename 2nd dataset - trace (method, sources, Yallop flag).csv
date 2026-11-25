@@ -1,0 +1,569 @@
+date,lat,lon,result,method,id,location,all_refs,sources,n_copies,source_file_line,V_code,O_code,includes_Yallop
+1921-02-08,32.2,-110.0,Sighted,NE,1,"Willcox, Arizona (nearest city)",Fatoohi329;Odeh97;Yallop93,Fatoohi+Odeh+Yallop,3,802,V,E,True
+1921-02-08,34.2,-118.0,Sighted,OA,2,"Monrovia, California (nearest city)",Fatoohi326,Fatoohi,1,799,V,E,False
+1921-02-08,34.2,-118.0,Sighted,NE,3,"Monrovia, California (nearest city)",Odeh99;Yallop94,Odeh+Yallop,2,7011,V,E,True
+1921-02-08,35.2,-111.7,Sighted,NE,4,"Flagstaff, Arizona (nearest city)",Fatoohi325;Odeh98;Yallop92,Fatoohi+Odeh+Yallop,3,798,V,E,True
+1921-02-08,42.3,-71.1,Sighted,NE,5,"Jamaica Plain, Massachusetts (nearest city)",Fatoohi324;Odeh96;Qur96;Yallop91,Fatoohi+Odeh+Qur+Yallop,4,797,V,E,True
+1942-12-08,40.7,-74.0,Sighted,OA,6,"New York City, New York (nearest city)",Fatoohi349,Fatoohi,1,824,V,E,False
+1942-12-08,40.7,-74.0,Sighted,NE,7,"New York City, New York (nearest city)",Odeh122;Qur122;Yallop107,Odeh+Qur+Yallop,3,6451,V,E,True
+1954-03-05,44.5,-88.0,Sighted,NE,8,"Green Bay, Wisconsin (nearest city)",Fatoohi351;Odeh124;Qur124;Yallop109,Fatoohi+Odeh+Qur+Yallop,4,827,V,E,True
+1961-01-17,34.0,-121.0,Sighted,NE,9,"Lompoc, California (nearest city)",Yallop110,Yallop,1,7753,V,E,True
+1961-01-17,34.0,-118.3,Sighted,NE,10,"View Park-Windsor Hills, California (nearest city)",Fatoohi352,Fatoohi,1,828,V,E,False
+1970-04-06,44.5,-88.0,Sighted,OA,11,"Green Bay, Wisconsin (nearest city)",Fatoohi354,Fatoohi,1,830,V,E,False
+1970-04-06,44.5,-88.0,Sighted,NE,12,"Green Bay, Wisconsin (nearest city)",Yallop113,Yallop,1,7756,V,E,True
+1970-04-06,44.5,-68.0,Sighted,NE,13,"Steuben, Maine (nearest city)",Odeh128,Odeh,1,6455,V,E,False
+1970-04-06,48.0,-122.0,Sighted,NE,14,"Machias, Washington (nearest city)",Fatoohi355;Odeh129;Qur129;Yallop114,Fatoohi+Odeh+Qur+Yallop,4,831,V,E,True
+1970-06-04,26.3,-98.2,Sighted,NE,15,"Edinburg, Texas (nearest city)",Fatoohi356;Odeh131;Yallop115,Fatoohi+Odeh+Yallop,3,832,V,E,True
+1970-06-04,28.0,-97.0,Sighted,NE,16,"Rockport, Texas (nearest city)",Fatoohi357;Odeh130;Yallop116,Fatoohi+Odeh+Yallop,3,833,V,E,True
+1971-04-25,39.5,-88.2,Sighted,OA,17,"Charleston, Illinois (nearest city)",Fatoohi359,Fatoohi,1,835,V,E,False
+1971-04-25,39.5,-88.2,Sighted,NE,18,"Charleston, Illinois (nearest city)",Odeh133;Qur133;Yallop118,Odeh+Qur+Yallop,3,6460,V,E,True
+1972-03-15,35.5,-118.0,Not Sighted,NE,19,"Inyokern, California (nearest city)",Qur134,Qur,1,7031,I,E,False
+1972-03-15,35.5,-118.0,Sighted,OA,20,"Inyokern, California (nearest city)",Qur135,Qur,1,7032,V,E,False
+1972-03-15,35.5,-117.6,Sighted,OA,21,"Ridgecrest, California (nearest city)",Fatoohi360;Fatoohi361;Odeh135;Yallop119;Yallop120,Fatoohi+Odeh+Yallop,5,837,V,E,True
+1972-03-15,35.5,-117.6,Not Sighted,NE,22,"Ridgecrest, California (nearest city)",Odeh134,Odeh,1,6461,I,E,False
+1973-03-05,40.0,-85.0,Sighted,OA,23,"Lynn, Indiana (nearest city)",Fatoohi362,Fatoohi,1,839,V,E,False
+1973-03-05,40.0,-85.0,Sighted,NE,24,"Lynn, Indiana (nearest city)",Qur136;Yallop121,Qur+Yallop,2,7033,V,E,True
+1976-12-21,29.9,-81.3,Sighted,NE,25,"Saint Augustine, Florida (nearest city)",Fatoohi365;Odeh140;Qur140;Yallop124,Fatoohi+Odeh+Qur+Yallop,4,842,V,E,True
+1976-12-21,37.6,-123.0,Sighted,NE,26,"Bolinas, California (nearest city)",Qur141,Qur,1,7038,V,E,False
+1976-12-21,37.6,-122.5,Sighted,NE,27,"Pacifica, California (nearest city)",Fatoohi366;Odeh141;Yallop125,Fatoohi+Odeh+Yallop,3,843,V,E,True
+1976-12-21,42.0,-91.6,Sighted,OA,28,"Marion, Iowa (nearest city)",Fatoohi364,Fatoohi,1,841,V,E,False
+1976-12-21,42.0,-91.6,Sighted,NE,29,"Marion, Iowa (nearest city)",Odeh139;Qur139;Yallop123,Odeh+Qur+Yallop,3,6466,V,E,True
+1976-12-21,42.7,-83.6,Sighted,NE,30,"Holly, Michigan (nearest city)",Fatoohi367;Odeh138;Qur138,Fatoohi+Odeh+Qur,3,844,V,E,False
+1976-12-21,43.8,-87.7,Sighted,NE,31,"Sheboygan, Wisconsin (nearest city)",Yallop126,Yallop,1,7770,V,E,True
+1977-02-18,42.7,-83.6,Sighted,NE,32,"Holly, Michigan (nearest city)",Yallop127,Yallop,1,7771,V,E,True
+1977-02-18,43.8,-87.7,Sighted,OA,33,"Sheboygan, Wisconsin (nearest city)",Fatoohi368,Fatoohi,1,845,V,E,False
+1977-02-18,43.8,-87.7,Sighted,NE,34,"Sheboygan, Wisconsin (nearest city)",Odeh142;Qur142,Odeh+Qur,2,6469,V,E,False
+1977-11-10,30.7,-104.0,Sighted,NE,35,"Fort Davis, Texas (nearest city)",Odeh143,Odeh,1,6470,V,M,False
+1978-01-09,27.7,-82.7,Sighted,OA,36,"Tierra Verde, Florida (nearest city)",Fatoohi379,Fatoohi,1,857,V,E,False
+1978-01-09,27.7,-82.7,Sighted,NE,37,"Tierra Verde, Florida (nearest city)",Odeh157;Qur157;Yallop139,Odeh+Qur+Yallop,3,6485,V,E,True
+1978-01-09,29.7,-98.1,Sighted,NE,38,"New Braunfels, Texas (nearest city)",Fatoohi386;Odeh161;Qur161;Yallop146,Fatoohi+Odeh+Qur+Yallop,4,865,V,E,True
+1978-01-09,29.9,-81.3,Sighted,NE,39,"Saint Augustine, Florida (nearest city)",Fatoohi380;Fatoohi381;Odeh153;Odeh154;Qur153;Yallop140;Yallop141,Fatoohi+Odeh+Qur+Yallop,7,859,V,E,True
+1978-01-09,30.0,-90.2,Sighted,OA,40,"Metairie Terrace, Louisiana (nearest city)",Fatoohi383;Fatoohi384,Fatoohi,2,862,V,E,False
+1978-01-09,30.0,-90.2,Sighted,NE,41,"Metairie Terrace, Louisiana (nearest city)",Fatoohi385;Odeh158;Odeh159;Odeh160;Qur158;Qur159;Yallop144;Yallop145,Fatoohi+Odeh+Qur+Yallop,8,864,V,E,True
+1978-01-09,30.9,-90.2,Sighted,NE,42,"Franklinton, Louisiana (nearest city)",Yallop143,Yallop,1,7788,V,E,True
+1978-01-09,33.9,-84.3,Sighted,OA,43,"Chamblee, Georgia (nearest city)",Fatoohi377,Fatoohi,1,855,V,E,False
+1978-01-09,33.9,-84.3,Sighted,NE,44,"Chamblee, Georgia (nearest city)",Odeh156;Qur156;Yallop137,Odeh+Qur+Yallop,3,6484,V,E,True
+1978-01-09,34.0,-81.1,Sighted,OA,45,"West Columbia, South Carolina (nearest city)",Fatoohi375;Fatoohi376,Fatoohi,2,853,V,E,False
+1978-01-09,34.0,-81.1,Sighted,NE,46,"West Columbia, South Carolina (nearest city)",Odeh151;Odeh152;Qur151;Yallop135;Yallop136,Odeh+Qur+Yallop,5,6479,V,E,True
+1978-01-09,36.0,-79.8,Sighted,OA,47,"Pleasant Garden, North Carolina (nearest city)",Fatoohi372;Fatoohi374,Fatoohi,2,850,V,E,False
+1978-01-09,36.0,-79.8,Sighted,NE,48,"Pleasant Garden, North Carolina (nearest city)",Fatoohi373;Odeh147;Odeh148;Odeh149;Qur147;Qur148;Yallop132;Yallop133;Yallop134,Fatoohi+Odeh+Qur+Yallop,9,851,V,E,True
+1978-01-09,38.9,-76.9,Sighted,OA,49,"Seat Pleasant, Maryland (nearest city)",Fatoohi371;Odeh145;Qur145,Fatoohi+Odeh+Qur,3,849,V,E,False
+1978-01-09,38.9,-76.9,Sighted,NE,50,"Seat Pleasant, Maryland (nearest city)",Yallop131,Yallop,1,7775,V,E,True
+1978-01-09,41.6,-93.6,Sighted,NE,51,"Des Moines, Iowa (nearest city)",Fatoohi370;Odeh155;Qur155;Yallop130,Fatoohi+Odeh+Qur+Yallop,4,848,V,E,True
+1978-01-09,41.9,-87.6,Sighted,NE,52,"Chicago, Illinois (nearest city)",Fatoohi378;Odeh146;Qur146;Yallop138,Fatoohi+Odeh+Qur+Yallop,4,856,V,E,True
+1978-01-09,43.0,-89.8,Sighted,OA,53,"Mount Horeb, Wisconsin (nearest city)",Fatoohi382,Fatoohi,1,861,V,E,False
+1978-01-09,43.0,-89.8,Sighted,NE,54,"Mount Horeb, Wisconsin (nearest city)",Odeh150;Qur150;Yallop142,Odeh+Qur+Yallop,3,6478,V,E,True
+1978-03-09,40.5,-89.0,Sighted,NE,55,"Normal, Illinois (nearest city)",Fatoohi391;Fatoohi394;Odeh167;Qur167;Yallop151;Yallop154,Fatoohi+Odeh+Qur+Yallop,6,871,V,E,True
+1978-03-09,40.5,-89.0,Sighted,OA,56,"Normal, Illinois (nearest city)",Qur168,Qur,1,7059,V,E,False
+1978-03-09,40.5,-69.0,Sighted,NE,57,"Nantucket, Massachusetts (nearest city)",Odeh168,Odeh,1,6497,V,E,False
+1978-03-09,41.3,-72.9,Sighted,NE,58,"New Haven, Connecticut (nearest city)",Fatoohi389;Odeh165;Odeh166;Yallop149;Yallop156,Fatoohi+Odeh+Yallop,5,868,V,E,True
+1978-03-09,41.3,-72.9,Sighted,OA,59,"New Haven, Connecticut (nearest city)",Fatoohi396,Fatoohi,1,876,V,E,False
+1978-03-09,41.6,-93.6,Sighted,NE,60,"Des Moines, Iowa (nearest city)",Fatoohi392;Fatoohi393;Odeh169;Odeh170;Yallop152;Yallop153,Fatoohi+Odeh+Yallop,6,872,V,E,True
+1978-03-09,42.7,-73.8,Sighted,OA,61,"Roessleville, New York (nearest city)",Fatoohi388,Fatoohi,1,867,V,E,False
+1978-03-09,42.7,-73.8,Sighted,NE,62,"Roessleville, New York (nearest city)",Fatoohi390;Odeh163;Odeh164;Qur163;Yallop148;Yallop150,Fatoohi+Odeh+Qur+Yallop,6,870,V,E,True
+1979-01-27,35.2,-111.7,Sighted,OA,63,"Flagstaff, Arizona (nearest city)",Odeh172,Odeh,1,6501,V,M,False
+1979-01-28,29.7,-82.4,Sighted,OA,64,"Alachua, Florida (nearest city)",Fatoohi398;Odeh175;Qur175,Fatoohi+Odeh+Qur,3,878,V,E,False
+1979-01-28,29.7,-82.4,Sighted,NE,65,"Alachua, Florida (nearest city)",Yallop159,Yallop,1,7804,V,E,True
+1979-01-28,29.9,-81.3,Sighted,NE,66,"Saint Augustine, Florida (nearest city)",Fatoohi397;Odeh173;Qur173;Yallop158,Fatoohi+Odeh+Qur+Yallop,4,877,V,E,True
+1979-01-28,37.8,-122.4,Sighted,OA,67,"San Francisco, California (nearest city)",Fatoohi403,Fatoohi,1,885,V,E,False
+1979-01-28,37.8,-122.4,Sighted,NE,68,"San Francisco, California (nearest city)",Odeh179;Yallop164,Odeh+Yallop,2,6508,V,E,True
+1979-01-28,38.7,-90.3,Sighted,OA,69,"Velda Village, Missouri (nearest city)",Fatoohi400;Qur177;Yallop161,Fatoohi+Qur+Yallop,3,882,V,E,True
+1979-01-28,38.7,-90.3,Not Sighted,OA,70,"Velda Village, Missouri (nearest city)",Odeh177,Odeh,1,6506,I,E,False
+1979-01-28,42.0,-93.6,Sighted,NE,71,"Ames, Iowa (nearest city)",Fatoohi401;Odeh176;Qur176;Yallop162,Fatoohi+Odeh+Qur+Yallop,4,883,V,E,True
+1979-01-28,42.0,-91.7,Sighted,OA,72,"Hiawatha, Iowa (nearest city)",Fatoohi399;Odeh174;Qur174;Yallop160,Fatoohi+Odeh+Qur+Yallop,4,879,V,E,True
+1979-01-28,47.6,-122.3,Sighted,OA,73,"Seattle, Washington (nearest city)",Fatoohi402,Fatoohi,1,884,V,E,False
+1979-01-28,47.6,-122.3,Sighted,NE,74,"Seattle, Washington (nearest city)",Odeh178;Yallop163,Odeh+Yallop,2,6507,V,E,True
+1980-07-13,41.4,-70.7,Sighted,NE,75,"West Tisbury, Massachusetts (nearest city)",Fatoohi404;Odeh180;Qur180,Fatoohi+Odeh+Qur,3,886,V,E,False
+1980-07-14,41.4,-70.7,Sighted,NE,76,"West Tisbury, Massachusetts (nearest city)",Yallop165,Yallop,1,7811,V,E,True
+1981-07-30,42.3,-71.3,Not Sighted,NE,77,"Wellesley, Massachusetts (nearest city)",Odeh181;Yallop166,Odeh+Yallop,2,6510,I,M,True
+1982-04-24,37.2,-84.1,Sighted,NE,78,"London, Kentucky (nearest city)",Fatoohi405;Yallop218,Fatoohi+Yallop,2,887,V,E,True
+1983-07-09,37.2,-84.1,Sighted,NE,79,"London, Kentucky (nearest city)",Odeh183;Yallop219,Odeh+Yallop,2,6511,V,M,True
+1983-11-05,37.2,-84.1,Sighted,OA,80,"London, Kentucky (nearest city)",Fatoohi406;Odeh185;Qur185;Yallop220,Fatoohi+Odeh+Qur+Yallop,4,888,V,E,True
+1983-12-05,37.2,-84.1,Sighted,OA,81,"London, Kentucky (nearest city)",Fatoohi409;Odeh188;Qur188;Yallop221,Fatoohi+Odeh+Qur+Yallop,4,891,V,E,True
+1984-01-03,37.2,-84.1,Sighted,OA,82,"London, Kentucky (nearest city)",Fatoohi412,Fatoohi,1,895,V,E,False
+1984-01-03,37.2,-84.1,Not Sighted,NE,83,"London, Kentucky (nearest city)",Odeh190;Yallop222,Odeh+Yallop,2,6517,I,E,True
+1984-03-03,37.2,-84.1,Sighted,OA,84,"London, Kentucky (nearest city)",Fatoohi416;Odeh195;Qur195,Fatoohi+Odeh+Qur,3,899,V,E,False
+1984-03-03,37.2,-84.1,Sighted,NE,85,"London, Kentucky (nearest city)",Yallop223,Yallop,1,7874,V,E,True
+1984-05-01,37.2,-84.1,Sighted,OA,86,"London, Kentucky (nearest city)",Fatoohi421,Fatoohi,1,905,V,E,False
+1984-05-01,37.2,-84.1,Not Sighted,NE,87,"London, Kentucky (nearest city)",Odeh199;Qur199;Yallop224,Odeh+Qur+Yallop,3,6522,I,E,True
+1984-11-23,34.0,-84.0,Sighted,OA,88,"Lawrenceville, Georgia (nearest city)",Yallop225,Yallop,1,7876,V,E,True
+1984-11-23,34.0,-81.0,Sighted,OA,89,"Forest Acres, South Carolina (nearest city)",Fatoohi433;Odeh212;Qur212,Fatoohi+Odeh+Qur,3,918,V,E,False
+1985-04-20,37.2,-84.1,Sighted,OA,90,"London, Kentucky (nearest city)",Fatoohi438,Fatoohi,1,923,V,E,False
+1985-04-20,37.2,-84.1,Not Sighted,NE,91,"London, Kentucky (nearest city)",Odeh216;Qur216;Yallop226,Odeh+Qur+Yallop,3,6531,I,E,True
+1986-10-05,40.8,-73.2,Sighted,NE,92,"Central Islip, New York (nearest city)",Fatoohi439;Yallop168,Fatoohi+Yallop,2,924,V,E,True
+1986-12-31,39.0,-77.0,Sighted,OA,93,"Langley Park, Maryland (nearest city)",Fatoohi440;Yallop169,Fatoohi+Yallop,2,926,V,E,True
+1986-12-31,39.0,-77.0,Not Sighted,NE,94,"Langley Park, Maryland (nearest city)",Odeh220;Qur220,Odeh+Qur,2,6535,I,E,False
+1987-04-27,37.2,-84.1,Not Sighted,NE,95,"London, Kentucky (nearest city)",Odeh221;Yallop227,Odeh+Yallop,2,6536,I,M,True
+1987-04-28,26.7,-81.8,Sighted,OA,96,"Tice, Florida (nearest city)",Fatoohi449,Fatoohi,1,935,V,E,False
+1987-04-28,26.7,-81.8,Sighted,NE,97,"Tice, Florida (nearest city)",Odeh223;Yallop179,Odeh+Yallop,2,6538,V,E,True
+1987-04-28,26.7,-81.1,Sighted,NE,98,"Moore Haven, Florida (nearest city)",Qur223,Qur,1,7089,V,E,False
+1987-04-28,28.0,-82.5,Not Sighted,NE,99,"Egypt Lake-Leto, Florida (nearest city)",Fatoohi450;Odeh229;Qur229;Qur229;Yallop180,Fatoohi+Odeh+Qur+Yallop,5,937,I,E,True
+1987-04-28,30.0,-90.1,Sighted,NE,100,"New Orleans, Louisiana (nearest city)",Fatoohi456;Odeh238;Yallop186,Fatoohi+Odeh+Yallop,3,943,V,E,True
+1987-04-28,30.3,-97.7,Sighted,NE,101,"Austin, Texas (nearest city)",Fatoohi458;Odeh240;Yallop188,Fatoohi+Odeh+Yallop,3,945,V,E,True
+1987-04-28,30.6,-104.0,Sighted,OA,102,"Fort Davis, Texas (nearest city)",Fatoohi459,Fatoohi,1,946,V,E,False
+1987-04-28,30.6,-104.0,Sighted,NE,103,"Fort Davis, Texas (nearest city)",Fatoohi460;Odeh241;Odeh242;Qur241;Yallop189;Yallop190,Fatoohi+Odeh+Qur+Yallop,6,948,V,E,True
+1987-04-28,33.0,-87.4,Not Sighted,NE,104,"Coaling, Alabama (nearest city)",Fatoohi454;Odeh236;Yallop184,Fatoohi+Odeh+Yallop,3,941,I,E,True
+1987-04-28,33.7,-84.4,Not Sighted,NE,105,"Hapeville, Georgia (nearest city)",Fatoohi451;Odeh235;Yallop181,Fatoohi+Odeh+Yallop,3,938,I,E,True
+1987-04-28,36.2,-81.7,Not Sighted,NE,106,"Boone, North Carolina (nearest city)",Fatoohi446;Odeh230;Yallop176,Fatoohi+Odeh+Yallop,3,932,I,E,True
+1987-04-28,36.2,-81.7,Sighted,OA,107,"Boone, North Carolina (nearest city)",Fatoohi447,Fatoohi,1,933,V,E,False
+1987-04-28,36.2,-81.7,Sighted,NE,108,"Boone, North Carolina (nearest city)",Fatoohi448;Odeh231;Odeh232;Qur230;Yallop177;Yallop178,Fatoohi+Odeh+Qur+Yallop,6,934,V,E,True
+1987-04-28,37.0,-122.0,Sighted,NE,109,"Live Oak, California (nearest city)",Fatoohi462;Odeh244;Qur244;Yallop192,Fatoohi+Odeh+Qur+Yallop,4,950,V,E,True
+1987-04-28,38.9,-77.1,Not Sighted,NE,110,"Arlington, Virginia (nearest city)",Fatoohi441;Fatoohi443;Qur224;Yallop171;Yallop173,Fatoohi+Qur+Yallop,5,927,I,E,True
+1987-04-28,38.9,-77.1,Sighted,OA,111,"Arlington, Virginia (nearest city)",Fatoohi442;Fatoohi444;Fatoohi445,Fatoohi,3,928,V,E,False
+1987-04-28,38.9,-77.1,Not Sighted,OA,112,"Arlington, Virginia (nearest city)",Odeh224;Odeh225;Odeh226;Yallop172,Odeh+Yallop,4,6539,I,E,True
+1987-04-28,38.9,-77.1,Sighted,NE,113,"Arlington, Virginia (nearest city)",Odeh227;Odeh228;Qur227;Yallop174;Yallop175,Odeh+Qur+Yallop,5,6542,V,E,True
+1987-04-28,38.9,-77.0,Sighted,OA,114,"Washington, D.C., Washington, D.C. (nearest city)",Fatoohi463,Fatoohi,1,951,V,E,False
+1987-04-28,38.9,-77.0,Sighted,NE,115,"Washington, D.C., Washington, D.C. (nearest city)",Odeh222;Qur222;Yallop170,Odeh+Qur+Yallop,3,6537,V,E,True
+1987-04-28,40.7,-112.0,Sighted,NE,116,"West Valley City, Utah (nearest city)",Qur243,Qur,1,7096,V,E,False
+1987-04-28,40.7,-111.9,Sighted,NE,117,"Centerfield, Utah (nearest city)",Fatoohi461;Odeh243;Yallop191,Fatoohi+Odeh+Yallop,3,949,V,E,True
+1987-04-28,40.8,-87.7,Not Sighted,NE,118,"Watseka, Illinois (nearest city)",Fatoohi455;Odeh237;Yallop185,Fatoohi+Odeh+Yallop,3,942,I,E,True
+1987-04-28,41.6,-93.7,Not Sighted,NE,119,"Windsor Heights, Iowa (nearest city)",Fatoohi457;Odeh239;Yallop187,Fatoohi+Odeh+Yallop,3,944,I,E,True
+1987-04-28,42.7,-84.5,Sighted,OA,120,"East Lansing, Michigan (nearest city)",Fatoohi452;Fatoohi453;Odeh233,Fatoohi+Odeh,3,939,V,E,False
+1987-04-28,42.7,-84.5,Sighted,NE,121,"East Lansing, Michigan (nearest city)",Odeh234;Yallop182;Yallop183,Odeh+Yallop,3,6549,V,E,True
+1987-05-28,39.2,-105.5,Sighted,NE,122,"Evergreen, Colorado (nearest city)",Fatoohi464,Fatoohi,1,952,V,E,False
+1987-05-29,39.2,-105.5,Sighted,NE,123,"Evergreen, Colorado (nearest city)",Yallop193,Yallop,1,7842,V,E,True
+1987-06-26,30.0,-100.0,Not Sighted,NE,124,"Rocksprings, Texas (nearest city)",Fatoohi467;Qur252;Qur252;Yallop197,Fatoohi+Qur+Yallop,4,954,I,E,True
+1987-06-26,30.0,-100.0,Sighted,OA,125,"Rocksprings, Texas (nearest city)",Odeh252,Odeh,1,6566,V,E,False
+1987-06-26,33.5,-113.0,Sighted,NE,126,"Buckeye, Arizona (nearest city)",Odeh253,Odeh,1,6567,V,E,False
+1987-06-26,33.5,-112.1,Sighted,NE,127,"Phoenix, Arizona (nearest city)",Fatoohi470;Yallop200,Fatoohi+Yallop,2,958,V,E,True
+1987-06-26,33.5,-112.0,Sighted,NE,128,"Paradise Valley, Arizona (nearest city)",Qur253,Qur,1,7105,V,E,False
+1987-06-26,37.0,-122.0,Sighted,NE,129,"Live Oak, California (nearest city)",Fatoohi471;Odeh254;Yallop201,Fatoohi+Odeh+Yallop,3,959,V,E,True
+1987-06-26,37.2,-84.1,Sighted,OA,130,"London, Kentucky (nearest city)",Fatoohi472;Odeh249;Qur249;Yallop228,Fatoohi+Odeh+Qur+Yallop,4,960,V,E,True
+1987-06-26,39.8,-105.0,Not Sighted,NE,131,"Twin Lakes, Colorado (nearest city)",Fatoohi468;Odeh250;Qur250;Yallop198,Fatoohi+Odeh+Qur+Yallop,4,955,I,E,True
+1987-06-26,40.7,-112.0,Sighted,OA,132,"West Valley City, Utah (nearest city)",Qur251,Qur,1,7102,V,E,False
+1987-06-26,40.7,-111.9,Sighted,OA,133,"Centerfield, Utah (nearest city)",Fatoohi469;Odeh251,Fatoohi+Odeh,2,956,V,E,False
+1987-06-26,40.7,-111.9,Sighted,NE,134,"Centerfield, Utah (nearest city)",Yallop199,Yallop,1,7847,V,E,True
+1987-06-26,42.7,-84.5,Sighted,OA,135,"East Lansing, Michigan (nearest city)",Fatoohi466;Odeh248;Qur248,Fatoohi+Odeh+Qur,3,953,V,E,False
+1987-06-26,42.7,-84.5,Sighted,NE,136,"East Lansing, Michigan (nearest city)",Yallop196,Yallop,1,7844,V,E,True
+1987-09-23,37.2,-84.1,Not Sighted,NE,137,"London, Kentucky (nearest city)",Odeh255;Yallop229,Odeh+Yallop,2,6569,I,E,True
+1988-01-19,32.2,-111.0,Sighted,OA,138,"South Tucson, Arizona (nearest city)",Fatoohi474;Qur256;Yallop230,Fatoohi+Qur+Yallop,3,961,V,E,True
+1988-01-19,32.2,-111.0,Not Sighted,NE,139,"South Tucson, Arizona (nearest city)",Odeh256,Odeh,1,6570,I,E,False
+1988-04-16,37.2,-84.1,Sighted,OA,140,"London, Kentucky (nearest city)",Fatoohi475,Fatoohi,1,962,V,E,False
+1988-04-16,37.2,-84.1,Not Sighted,NE,141,"London, Kentucky (nearest city)",Odeh257;Qur257;Yallop231,Odeh+Qur+Yallop,3,6571,I,E,True
+1988-05-15,37.2,-84.1,Not Sighted,NE,142,"London, Kentucky (nearest city)",Odeh258;Yallop232,Odeh+Yallop,2,6572,I,M,True
+1988-06-13,37.2,-84.1,Sighted,OA,143,"London, Kentucky (nearest city)",Odeh259;Yallop233,Odeh+Yallop,2,6573,V,M,True
+1988-06-14,37.2,-84.1,Sighted,OA,144,"London, Kentucky (nearest city)",Fatoohi476,Fatoohi,1,963,V,E,False
+1988-06-14,37.2,-84.1,Not Sighted,NE,145,"London, Kentucky (nearest city)",Odeh260;Qur260;Yallop234,Odeh+Qur+Yallop,3,6574,I,E,True
+1989-04-04,41.9,-88.7,Sighted,NE,146,"Cortland, Illinois (nearest city)",Yallop235,Yallop,1,7888,V,M,True
+1989-04-06,34.0,-107.2,Sighted,NE,147,"Socorro, New Mexico (nearest city)",Fatoohi477;Yallop236,Fatoohi+Yallop,2,964,V,E,True
+1989-05-05,30.3,-97.0,Sighted,OA,148,"Lexington, Texas (nearest city)",Fatoohi482;Odeh263;Yallop241,Fatoohi+Odeh+Yallop,3,970,V,E,True
+1989-05-05,39.7,-106.0,Sighted,OA,149,"Silverthorne, Colorado (nearest city)",Qur267,Qur,1,7112,V,E,False
+1989-05-05,39.7,-105.5,Sighted,OA,150,"Idaho Springs, Colorado (nearest city)",Fatoohi479;Odeh267;Yallop238,Fatoohi+Odeh+Yallop,3,966,V,E,True
+1989-05-05,42.7,-84.8,Sighted,OA,151,"Grand Ledge, Michigan (nearest city)",Fatoohi480;Fatoohi481;Odeh264;Qur264;Yallop239,Fatoohi+Odeh+Qur+Yallop,5,968,V,E,True
+1989-05-05,42.7,-84.8,Not Sighted,NE,152,"Grand Ledge, Michigan (nearest city)",Odeh265;Qur265;Yallop240,Odeh+Qur+Yallop,3,6577,I,E,True
+1989-05-05,43.0,-85.7,Sighted,OA,153,"Grand Rapids, Michigan (nearest city)",Fatoohi478;Odeh266;Qur266;Yallop237,Fatoohi+Odeh+Qur+Yallop,4,965,V,E,True
+1989-07-02,32.4,-111.0,Sighted,OA,154,"Tortolita, Arizona (nearest city)",Odeh270,Odeh,1,6582,V,M,False
+1989-07-04,37.4,-121.6,Sighted,NE,155,"East Foothills, California (nearest city)",Fatoohi485,Fatoohi,1,972,V,E,False
+1989-07-05,37.4,-121.6,Sighted,NE,156,"East Foothills, California (nearest city)",Yallop244,Yallop,1,7898,V,E,True
+1989-10-02,36.1,-108.8,Sighted,NE,157,"Navajo, New Mexico (nearest city)",Fatoohi486,Fatoohi,1,973,V,E,False
+1989-10-03,36.1,-116.0,Sighted,NE,158,"Pahrump, Nevada (nearest city)",Yallop245,Yallop,1,7899,V,E,True
+1990-02-25,35.6,-83.5,Sighted,OA,159,"Gatlinburg, Tennessee (nearest city)",Fatoohi487;Fatoohi488;Fatoohi489;Odeh275;Qur275;Yallop279,Fatoohi+Odeh+Qur+Yallop,6,974,V,E,True
+1990-02-25,35.6,-83.5,Sighted,NE,160,"Gatlinburg, Tennessee (nearest city)",Odeh274;Qur274;Yallop278,Odeh+Qur+Yallop,3,6584,V,E,True
+1990-02-25,35.6,-83.5,Not Sighted,NE,161,"Gatlinburg, Tennessee (nearest city)",Qur276;Yallop280,Qur+Yallop,2,7117,I,E,True
+1990-04-24,41.6,-73.7,Sighted,OA,162,"Hillside Lake, New York (nearest city)",Odeh277;Yallop246,Odeh+Yallop,2,6587,V,M,True
+1990-04-25,37.7,-121.5,Sighted,NE,163,"Tracy, California (nearest city)",Fatoohi491;Yallop248,Fatoohi+Yallop,2,979,V,E,True
+1990-04-25,41.6,-73.7,Sighted,OA,164,"Hillside Lake, New York (nearest city)",Fatoohi490;Odeh278;Yallop247,Fatoohi+Odeh+Yallop,3,978,V,E,True
+1990-04-25,41.6,-73.7,Sighted,NE,165,"Hillside Lake, New York (nearest city)",Qur278,Qur,1,7118,V,E,False
+1990-05-23,31.6,-110.5,Sighted,NE,166,"Huachuca City, Arizona (nearest city)",Odeh280;Yallop249,Odeh+Yallop,2,6590,V,M,True
+1990-05-24,31.6,-111.0,Sighted,OA,167,"Tubac, Arizona (nearest city)",Qur282,Qur,1,7121,V,E,False
+1990-05-24,31.6,-110.5,Sighted,OA,168,"Huachuca City, Arizona (nearest city)",Fatoohi495;Odeh282;Yallop250,Fatoohi+Odeh+Yallop,3,983,V,E,True
+1990-05-24,32.4,-111.0,Sighted,OA,169,"Tortolita, Arizona (nearest city)",Odeh283,Odeh,1,6593,V,E,False
+1990-05-24,32.4,-111.0,Not Sighted,NE,170,"Tortolita, Arizona (nearest city)",Qur283,Qur,1,7122,I,E,False
+1990-05-24,34.2,-118.1,Sighted,OA,171,"Altadena, California (nearest city)",Fatoohi492;Fatoohi493;Odeh284;Yallop251,Fatoohi+Odeh+Yallop,4,980,V,E,True
+1990-05-24,34.2,-118.1,Sighted,NE,172,"Altadena, California (nearest city)",Odeh285;Yallop252,Odeh+Yallop,2,6595,V,E,True
+1990-05-24,34.2,-118.0,Sighted,OA,173,"Monrovia, California (nearest city)",Qur284,Qur,1,7123,V,E,False
+1990-05-24,34.2,-118.0,Sighted,NE,174,"Monrovia, California (nearest city)",Qur285,Qur,1,7124,V,E,False
+1990-05-24,35.6,-83.5,Sighted,OA,175,"Gatlinburg, Tennessee (nearest city)",Fatoohi494;Odeh281;Qur281;Yallop281,Fatoohi+Odeh+Qur+Yallop,4,982,V,E,True
+1990-11-19,39.0,-76.8,Sighted,NE,176,"Glenn Dale, Maryland (nearest city)",Fatoohi496;Yallop282,Fatoohi+Yallop,2,984,V,E,True
+1990-12-18,39.0,-76.8,Sighted,NE,177,"Glenn Dale, Maryland (nearest city)",Fatoohi497;Yallop283,Fatoohi+Yallop,2,985,V,E,True
+1991-03-16,32.4,-111.0,Sighted,OA,178,"Tortolita, Arizona (nearest city)",Odeh291,Odeh,1,6599,V,E,False
+1991-03-17,39.0,-76.8,Sighted,NE,179,"Glenn Dale, Maryland (nearest city)",Fatoohi498;Yallop284,Fatoohi+Yallop,2,986,V,E,True
+1991-05-15,39.0,-76.8,Sighted,NE,180,"Glenn Dale, Maryland (nearest city)",Fatoohi499,Fatoohi,1,987,V,E,False
+1991-05-16,39.0,-84.0,Sighted,NE,181,"Williamsburg, Ohio (nearest city)",Yallop285,Yallop,1,7943,V,E,True
+1992-03-05,39.0,-76.8,Sighted,NE,182,"Glenn Dale, Maryland (nearest city)",Fatoohi500;Yallop287,Fatoohi+Yallop,2,990,V,E,True
+1995-01-01,33.0,-106.0,Sighted,OA,183,"La Luz, New Mexico (nearest city)",Fatoohi501;Odeh301;Qur301;Yallop289,Fatoohi+Odeh+Qur+Yallop,4,991,V,E,True
+1996-01-19,32.4,-111.0,Sighted,NE,184,"Tortolita, Arizona (nearest city)",Odeh309;Yallop291,Odeh+Yallop,2,6614,V,M,True
+1996-01-20,32.4,-111.0,Sighted,OA,185,"Tortolita, Arizona (nearest city)",Fatoohi503;Odeh310;Yallop292,Fatoohi+Odeh+Yallop,3,993,V,E,True
+1996-01-20,32.8,-113.2,Sighted,OA,186,"Gila Bend, Arizona (nearest city)",Fatoohi504;Odeh311;Yallop293,Fatoohi+Odeh+Yallop,3,994,V,E,True
+1996-01-20,34.1,-118.3,Sighted,OA,187,"Hollywood, California (nearest city)",Fatoohi505;Fatoohi506;Odeh312;Yallop294,Fatoohi+Odeh+Yallop,4,995,V,E,True
+1996-01-20,34.1,-118.3,Not Sighted,NE,188,"Hollywood, California (nearest city)",Odeh313;Yallop295,Odeh+Yallop,2,6619,I,E,True
+1996-01-20,34.1,-118.0,Sighted,OA,189,"Mayflower Village, California (nearest city)",Qur312,Qur,1,7138,V,E,False
+1996-01-21,32.42,-110.95,Sighted,OA,190,"Oro Valley, Arizona (nearest city)",Amir7,Amir,1,543,V,E,False
+1998-01-27,29.8,-95.4,Sighted,OA,191,"Houston, Texas (nearest city)",Odeh331,Odeh,1,6638,V,M,False
+1998-01-28,29.8,-95.4,Sighted,OA,192,"Houston, Texas (nearest city)",Odeh332;Qur332,Odeh+Qur,2,6639,V,E,False
+1998-01-28,34.2,-118.1,Sighted,NE,193,"Altadena, California (nearest city)",Odeh333,Odeh,1,6640,V,E,False
+1999-09-10,38.8,-77.0,Sighted,OA,194,"Forest Heights, Maryland (nearest city)",Odeh376;Qur376,Odeh+Qur,2,6676,V,E,False
+2000-10-27,38.8,-77.2,Not Sighted,NE,195,"North Springfield, Virginia (nearest city)",Odeh422;Qur422,Odeh+Qur,2,6721,I,E,False
+2000-11-26,32.29,-111.05,Sighted,NE,196,"Flowing Wells, Arizona (nearest city)",Ho257;Ho258;Ho259;Ho260;Ho261,Ho,5,1225,V,E,False
+2000-12-26,32.29,-111.05,Sighted,NE,197,"Flowing Wells, Arizona (nearest city)",Ho266,Ho,1,1235,V,E,False
+2001-01-25,32.29,-111.05,Sighted,NE,198,"Flowing Wells, Arizona (nearest city)",Ho273;Ho274,Ho,2,1243,V,E,False
+2001-01-25,40.4,-74.5,Sighted,NE,199,"Dayton, New Jersey (nearest city)",Qur441,Qur,1,7249,V,E,False
+2001-01-25,40.4,-74.2,Sighted,NE,200,"Strathmore, New Jersey (nearest city)",Odeh441,Odeh,1,6740,V,E,False
+2001-01-25,40.8,-74.0,Sighted,NE,201,"Guttenberg, New Jersey (nearest city)",Odeh440,Odeh,1,6739,V,E,False
+2001-01-25,40.8,-74.0,Sighted,OA,202,"Guttenberg, New Jersey (nearest city)",Qur440,Qur,1,7248,V,E,False
+2001-03-26,32.29,-111.05,Sighted,NE,203,"Flowing Wells, Arizona (nearest city)",Ho294,Ho,1,1266,V,E,False
+2001-05-23,32.29,-111.05,Sighted,NE,204,"Flowing Wells, Arizona (nearest city)",Ho309;Ho310;Ho311,Ho,3,1283,V,E,False
+2001-07-21,33.73,-111.93,Sighted,NE,205,"Carefree, Arizona (nearest city)",Ho335,Ho,1,1312,V,E,False
+2001-08-19,32.29,-111.05,Sighted,NE,206,"Flowing Wells, Arizona (nearest city)",Ho347,Ho,1,1325,V,E,False
+2001-08-19,33.9,-118.0,Sighted,NE,207,"La Mirada, California (nearest city)",Odeh479;Qur479,Odeh+Qur,2,6766,V,E,False
+2001-09-17,32.29,-111.05,Sighted,OA,208,"Flowing Wells, Arizona (nearest city)",Ho359,Ho,1,1338,V,E,False
+2001-10-17,32.29,-111.05,Sighted,NE,209,"Flowing Wells, Arizona (nearest city)",Ho369;Ho370;Ho371;Ho372;Ho373,Ho,5,1349,V,E,False
+2001-11-15,32.29,-111.05,Not Sighted,NE,210,"Flowing Wells, Arizona (nearest city)",Ho374,Ho,1,1355,I,E,False
+2001-11-15,41.1,-74.0,Not Sighted,NE,211,"Bardonia, New York (nearest city)",Odeh502;Qur502,Odeh+Qur,2,6786,I,E,False
+2001-12-13,32.29,-111.05,Sighted,NE,212,"Flowing Wells, Arizona (nearest city)",Ho526,Ho,1,1524,V,M,False
+2001-12-15,32.4,-111.0,Sighted,NE,213,"Tortolita, Arizona (nearest city)",Odeh509,Odeh,1,6790,V,E,False
+2002-01-14,32.29,-111.05,Sighted,NE,214,"Flowing Wells, Arizona (nearest city)",Ho381;Ho382;Ho383;Ho384;Ho385,Ho,5,1363,V,E,False
+2002-02-12,32.4,-111.0,Not Sighted,NE,215,"Tortolita, Arizona (nearest city)",Odeh516,Odeh,1,6797,I,E,False
+2002-03-14,32.22,-111.1,Sighted,OA,216,"Tucson Estates, Arizona (nearest city)",Ho386;Ho388,Ho,2,1368,V,E,False
+2002-03-14,32.22,-111.1,Sighted,NE,217,"Tucson Estates, Arizona (nearest city)",Ho387;Ho389;Ho390;Ho391,Ho,4,1369,V,E,False
+2002-04-13,26.0,-80.3,Sighted,NE,218,"Sunshine Ranches, Florida (nearest city)",Odeh526;Qur526,Odeh+Qur,2,6807,V,E,False
+2002-04-13,32.29,-111.05,Sighted,NE,219,"Flowing Wells, Arizona (nearest city)",Ho392;Ho393;Ho394;Ho395;Ho396;Ho397;Ho398;Ho399,Ho,8,1375,V,E,False
+2002-04-13,32.4,-111.0,Sighted,NE,220,"Tortolita, Arizona (nearest city)",Odeh527;Qur527,Odeh+Qur,2,6808,V,E,False
+2002-05-13,32.29,-111.05,Sighted,NE,221,"Flowing Wells, Arizona (nearest city)",Ho406;Ho407;Ho408;Ho411,Ho,4,1391,V,E,False
+2002-06-09,32.29,-111.05,Sighted,NE,222,"Flowing Wells, Arizona (nearest city)",Ho533,Ho,1,1532,V,M,False
+2002-06-11,32.29,-111.05,Sighted,NE,223,"Flowing Wells, Arizona (nearest city)",Ho413;Ho414;Ho415;Ho416;Ho417,Ho,5,1399,V,E,False
+2002-06-11,32.4,-111.0,Sighted,NE,224,"Tortolita, Arizona (nearest city)",Odeh539;Qur539,Odeh+Qur,2,6820,V,E,False
+2002-10-06,32.4,-111.0,Sighted,OA,225,"Tortolita, Arizona (nearest city)",Odeh552,Odeh,1,6832,V,E,False
+2002-11-05,26.0,-80.3,Sighted,NE,226,"Sunshine Ranches, Florida (nearest city)",Odeh562,Odeh,1,6842,V,E,False
+2002-11-05,26.0,-80.3,Not Sighted,NE,227,"Sunshine Ranches, Florida (nearest city)",Qur562,Qur,1,7341,I,E,False
+2002-11-05,32.4,-111.0,Sighted,NE,228,"Tortolita, Arizona (nearest city)",Odeh563;Qur563,Odeh+Qur,2,6843,V,E,False
+2003-01-03,32.4,-111.0,Sighted,NE,229,"Tortolita, Arizona (nearest city)",Odeh576;Qur576,Odeh+Qur,2,6855,V,E,False
+2003-01-03,33.9,-118.0,Sighted,OA,230,"La Mirada, California (nearest city)",Odeh575;Qur575,Odeh+Qur,2,6854,V,E,False
+2003-04-02,33.8,-118.2,Sighted,NE,231,"Signal Hill, California (nearest city)",Odeh588,Odeh,1,6866,V,E,False
+2003-04-02,33.8,-118.0,Sighted,NE,232,"Stanton, California (nearest city)",Qur588,Qur,1,7360,V,E,False
+2003-04-02,47.6,-117.6,Sighted,NE,233,"Airway Heights, Washington (nearest city)",Odeh587,Odeh,1,6865,V,E,False
+2003-05-31,26.0,-80.3,Not Sighted,NE,234,"Sunshine Ranches, Florida (nearest city)",Odeh600;Qur600,Odeh+Qur,2,6879,I,E,False
+2003-09-26,32.4,-111.0,Sighted,NE,235,"Tortolita, Arizona (nearest city)",Odeh616;Qur616,Odeh+Qur,2,6892,V,E,False
+2003-09-26,41.8,-112.0,Sighted,OA,236,"Benson, Utah (nearest city)",Qur615,Qur,1,7380,V,E,False
+2003-09-26,41.8,-111.8,Sighted,OA,237,"Hyde Park, Utah (nearest city)",Odeh615,Odeh,1,6891,V,E,False
+2003-10-25,44.6,-123.1,Not Sighted,NE,238,"Albany, Oregon (nearest city)",Odeh620,Odeh,1,6894,I,E,False
+2003-11-24,41.5,-112.0,Sighted,OA,239,"Brigham City, Utah (nearest city)",Odeh629;Qur629,Odeh+Qur,2,6903,V,E,False
+2003-11-24,47.6,-117.5,Not Sighted,NE,240,"Spokane, Washington (nearest city)",Odeh628,Odeh,1,6902,I,E,False
+2004-01-22,41.8,-123.1,Sighted,NE,241,"Happy Camp, California (nearest city)",Odeh641,Odeh,1,6912,V,E,False
+2004-01-22,41.8,-123.0,Sighted,NE,242,"Yreka, California (nearest city)",Qur641,Qur,1,7398,V,E,False
+2004-03-21,33.9,-118.0,Sighted,NE,243,"La Mirada, California (nearest city)",Odeh652;Qur652,Odeh+Qur,2,6921,V,E,False
+2004-03-21,36.8,-81.8,Sighted,NE,244,"Glade Spring, Virginia (nearest city)",Odeh651;Qur651,Odeh+Qur,2,6920,V,E,False
+2004-04-19,32.4,-111.0,Not Sighted,NE,245,"Tortolita, Arizona (nearest city)",Odeh654,Odeh,1,6922,I,E,False
+2004-05-19,32.4,-111.0,Sighted,OA,246,"Tortolita, Arizona (nearest city)",Odeh661,Odeh,1,6930,V,E,False
+2004-06-18,36.8,-81.8,Sighted,OA,247,"Glade Spring, Virginia (nearest city)",Qur671,Qur,1,7418,V,E,False
+2004-06-18,47.6,-118.0,Sighted,NE,248,"Davenport, Washington (nearest city)",Qur670,Qur,1,7417,V,E,False
+2004-06-18,47.6,-117.6,Sighted,NE,249,"Airway Heights, Washington (nearest city)",Odeh670,Odeh,1,6938,V,E,False
+2004-09-13,32.4,-111.0,Sighted,NE,250,"Tortolita, Arizona (nearest city)",Odeh685,Odeh,1,6950,V,M,False
+2004-09-14,32.4,-110.8,Not Sighted,NE,251,"Catalina Foothills, Arizona (nearest city)",Odeh687,Odeh,1,6951,I,E,False
+2004-10-13,32.4,-110.7,Sighted,OA,252,"Tanque Verde, Arizona (nearest city)",Odeh697,Odeh,1,6960,V,M,False
+2004-10-14,25.8,-80.2,Not Sighted,NE,253,"Miami, Florida (nearest city)",Odeh706;Qur706,Odeh+Qur,2,6970,I,E,False
+2004-10-14,32.2,-111.1,Sighted,OA,254,"Tucson Estates, Arizona (nearest city)",Odeh707,Odeh,1,6971,V,E,False
+2004-10-14,33.9,-118.0,Not Sighted,NE,255,"La Mirada, California (nearest city)",Odeh705,Odeh,1,6969,I,E,False
+2004-10-14,34.1,-118.2,Not Sighted,NE,256,"South Pasadena, California (nearest city)",Odeh704,Odeh,1,6968,I,E,False
+2004-10-14,44.6,-123.1,Not Sighted,NE,257,"Albany, Oregon (nearest city)",Odeh701,Odeh,1,6965,I,E,False
+2004-11-13,36.8,-81.8,Sighted,NE,258,"Glade Spring, Virginia (nearest city)",Qur716,Qur,1,7449,V,E,False
+2004-12-11,32.4,-110.7,Not Sighted,NE,259,"Tanque Verde, Arizona (nearest city)",Odeh721,Odeh,1,6982,I,M,False
+2004-12-12,32.4,-111.0,Sighted,NE,260,"Tortolita, Arizona (nearest city)",Qur727,Qur,1,7456,V,E,False
+2004-12-12,32.4,-110.7,Sighted,NE,261,"Tanque Verde, Arizona (nearest city)",Odeh727,Odeh,1,6988,V,E,False
+2005-01-10,26.0,-80.3,Not Sighted,NE,262,"Sunshine Ranches, Florida (nearest city)",Odeh731,Odeh,1,6990,I,E,False
+2005-03-10,32.42,-110.95,Sighted,OA,263,"Oro Valley, Arizona (nearest city)",Amir49,Amir,1,520,V,E,False
+2005-05-08,32.42,-110.95,Sighted,OA,264,"Oro Valley, Arizona (nearest city)",Amir52,Amir,1,524,V,E,False
+2009-12-15,32.22,-110.97,Not Sighted,NE,265,"South Tucson, Arizona (nearest city)",ICOP31MUH,ICOP,1,1687,I,M,False
+2009-12-16,37.23,-80.41,Not Sighted,NE,266,"Blacksburg, Virginia (nearest city)",ICOP31MUH,ICOP,1,1689,I,E,False
+2009-12-17,30.68,-104.02,Sighted,NE,267,"Fort Davis, Texas (nearest city)",ICOP31MUH,ICOP,1,1686,V,E,False
+2009-12-17,37.23,-80.41,Sighted,NE,268,"Blacksburg, Virginia (nearest city)",ICOP31MUH,ICOP,1,1690,V,E,False
+2010-01-15,37.23,-80.41,Not Sighted,NE,269,"Blacksburg, Virginia (nearest city)",ICOP31SAF,ICOP,1,1800,I,E,False
+2010-02-13,32.22,-110.97,Not Sighted,NE,270,"South Tucson, Arizona (nearest city)",ICOP31RAA,ICOP,1,1708,I,M,False
+2010-02-14,37.23,-80.41,Not Sighted,NE,271,"Blacksburg, Virginia (nearest city)",ICOP31RAA,ICOP,1,1711,I,E,False
+2010-02-15,37.23,-80.41,Sighted,NE,272,"Blacksburg, Virginia (nearest city)",ICOP31RAA,ICOP,1,1712,V,E,False
+2010-03-16,29.65,-82.32,Sighted,NE,273,"Gainesville, Florida (nearest city)",ICOP31RAT,ICOP,1,1782,V,E,False
+2010-03-16,41.83,-86.36,Sighted,NE,274,"Buchanan, Michigan (nearest city)",ICOP31RAT,ICOP,1,1784,V,E,False
+2010-04-14,32.22,-110.97,Not Sighted,NE,275,"South Tucson, Arizona (nearest city)",ICOP31JUA,ICOP,1,1621,I,E,False
+2010-04-14,37.23,-80.41,Not Sighted,NE,276,"Blacksburg, Virginia (nearest city)",ICOP31JUA,ICOP,1,1624,I,E,False
+2010-04-15,32.22,-110.97,Sighted,OA,277,"South Tucson, Arizona (nearest city)",ICOP31JUA,ICOP,1,1622,V,E,False
+2010-04-15,37.23,-80.41,Sighted,NE,278,"Blacksburg, Virginia (nearest city)",ICOP31JUA,ICOP,1,1625,V,E,False
+2010-05-13,32.22,-110.97,Not Sighted,NE,279,"South Tucson, Arizona (nearest city)",ICOP31JUT,ICOP,1,1645,I,M,False
+2010-05-14,37.23,-80.41,Not Sighted,NE,280,"Blacksburg, Virginia (nearest city)",ICOP31JUT,ICOP,1,1648,I,E,False
+2010-06-11,32.22,-110.97,Sighted,OA,281,"South Tucson, Arizona (nearest city)",ICOP31RAJ,ICOP,1,1733,V,M,False
+2010-06-12,32.22,-110.97,Not Sighted,NE,282,"South Tucson, Arizona (nearest city)",ICOP31RAJ,ICOP,1,1734,I,E,False
+2010-06-12,37.23,-80.41,Not Sighted,NE,283,"Blacksburg, Virginia (nearest city)",ICOP31RAJ,ICOP,1,1735,I,E,False
+2010-06-13,37.23,-80.41,Sighted,NE,284,"Blacksburg, Virginia (nearest city)",ICOP31RAJ,ICOP,1,1736,V,E,False
+2010-07-12,37.23,-80.41,Not Sighted,NE,285,"Blacksburg, Virginia (nearest city)",ICOP31SHA,ICOP,1,1823,I,E,False
+2010-08-10,30.68,-104.02,Not Sighted,NE,286,"Fort Davis, Texas (nearest city)",ICOP31RAM,ICOP,1,1755,I,E,False
+2010-08-10,37.23,-80.41,Not Sighted,NE,287,"Blacksburg, Virginia (nearest city)",ICOP31RAM,ICOP,1,1763,I,E,False
+2010-08-11,37.23,-80.41,Not Sighted,NE,288,"Blacksburg, Virginia (nearest city)",ICOP31RAM,ICOP,1,1764,I,E,False
+2010-09-09,30.68,-104.02,Not Sighted,NE,289,"Fort Davis, Texas (nearest city)",ICOP31SHW,ICOP,1,1845,I,E,False
+2010-09-09,37.23,-80.41,Not Sighted,NE,290,"Blacksburg, Virginia (nearest city)",ICOP31SHW,ICOP,1,1850,I,E,False
+2010-09-09,37.23,-80.41,Sighted,NE,291,"Blacksburg, Virginia (nearest city)",ICOP31SHW,ICOP,1,1851,V,E,False
+2010-10-08,27.97,-82.8,Sighted,OA,292,"Clearwater, Florida (nearest city)",ICOP31KEA,ICOP,1,1660,V,E,False
+2010-10-08,30.68,-104.02,Sighted,NE,293,"Fort Davis, Texas (nearest city)",ICOP31KEA,ICOP,1,1662,V,E,False
+2010-10-08,37.24,-80.43,Sighted,OA,294,"Blacksburg, Virginia (nearest city)",ICOP31KEA,ICOP,1,1664,V,E,False
+2010-10-09,37.12,-78.49,Sighted,NE,295,"Hampden Sydney, Virginia (nearest city)",ICOP31KEA,ICOP,1,1663,V,E,False
+2010-11-06,37.24,-80.43,Not Sighted,NE,296,"Blacksburg, Virginia (nearest city)",ICOP31HEJ,ICOP,1,1606,I,E,False
+2010-11-07,37.24,-80.43,Sighted,OA,297,"Blacksburg, Virginia (nearest city)",ICOP31HEJ,ICOP,1,1607,V,E,False
+2010-12-06,37.27,-79.94,Not Sighted,NE,298,"Roanoke, Virginia (nearest city)",ICOP32MUH,ICOP,1,1965,I,E,False
+2010-12-07,37.23,-80.41,Sighted,NE,299,"Blacksburg, Virginia (nearest city)",ICOP32MUH,ICOP,1,1964,V,E,False
+2011-01-03,32.22,-110.97,Not Sighted,NE,300,"South Tucson, Arizona (nearest city)",ICOP32SAF,ICOP,1,2069,I,M,False
+2011-01-04,37.23,-80.41,Not Sighted,NE,301,"Blacksburg, Virginia (nearest city)",ICOP32SAF,ICOP,1,2072,I,E,False
+2011-01-05,37.23,-80.41,Sighted,NE,302,"Blacksburg, Virginia (nearest city)",ICOP32SAF,ICOP,1,2073,V,E,False
+2011-02-02,32.22,-110.97,Not Sighted,NE,303,"South Tucson, Arizona (nearest city)",ICOP32RAA,ICOP,1,1978,I,M,False
+2011-02-03,37.23,-80.41,Not Sighted,NE,304,"Blacksburg, Virginia (nearest city)",ICOP32RAA,ICOP,1,1982,I,E,False
+2011-02-03,41.34,-75.73,Not Sighted,NE,305,"Avoca, Pennsylvania (nearest city)",ICOP32RAA,ICOP,1,1984,I,E,False
+2011-02-04,37.23,-80.41,Not Sighted,NE,306,"Blacksburg, Virginia (nearest city)",ICOP32RAA,ICOP,1,1983,I,E,False
+2011-03-05,30.68,-104.02,Sighted,NE,307,"Fort Davis, Texas (nearest city)",ICOP32RAT,ICOP,1,2047,V,E,False
+2011-03-05,37.23,-80.41,Not Sighted,NE,308,"Blacksburg, Virginia (nearest city)",ICOP32RAT,ICOP,1,2051,I,E,False
+2011-04-02,40.71,-74.01,Not Sighted,NE,309,"New York City, New York (nearest city)",ICOP32JUA,ICOP,1,1898,I,M,False
+2011-04-04,37.23,-80.41,Not Sighted,NE,310,"Blacksburg, Virginia (nearest city)",ICOP32JUA,ICOP,1,1897,I,E,False
+2011-05-02,32.22,-110.97,Not Sighted,NE,311,"South Tucson, Arizona (nearest city)",ICOP32JUT,ICOP,1,1910,I,M,False
+2011-05-03,30.68,-104.02,Not Sighted,NE,312,"Fort Davis, Texas (nearest city)",ICOP32JUT,ICOP,1,1909,I,E,False
+2011-05-03,32.22,-110.97,Sighted,OA,313,"South Tucson, Arizona (nearest city)",ICOP32JUT,ICOP,1,1911,V,E,False
+2011-05-03,37.23,-80.41,Not Sighted,NE,314,"Blacksburg, Virginia (nearest city)",ICOP32JUT,ICOP,1,1913,I,E,False
+2011-05-04,37.23,-80.41,Sighted,NE,315,"Blacksburg, Virginia (nearest city)",ICOP32JUT,ICOP,1,1914,V,E,False
+2011-06-02,29.65,-82.32,Sighted,OA,316,"Gainesville, Florida (nearest city)",ICOP32RAJ,ICOP,1,1996,V,E,False
+2011-06-02,37.23,-80.41,Not Sighted,NE,317,"Blacksburg, Virginia (nearest city)",ICOP32RAJ,ICOP,1,1997,I,E,False
+2011-06-02,41.34,-75.73,Not Sighted,NE,318,"Avoca, Pennsylvania (nearest city)",ICOP32RAJ,ICOP,1,1999,I,E,False
+2011-06-03,37.23,-80.41,Sighted,NE,319,"Blacksburg, Virginia (nearest city)",ICOP32RAJ,ICOP,1,1998,V,E,False
+2011-07-01,32.22,-110.97,Not Sighted,NE,320,"South Tucson, Arizona (nearest city)",ICOP32SHA,ICOP,1,2089,I,E,False
+2011-07-01,37.23,-80.41,Not Sighted,NE,321,"Blacksburg, Virginia (nearest city)",ICOP32SHA,ICOP,1,2092,I,E,False
+2011-07-02,37.23,-80.41,Sighted,NE,322,"Blacksburg, Virginia (nearest city)",ICOP32SHA,ICOP,1,2093,V,E,False
+2011-07-02,41.34,-75.73,Sighted,NE,323,"Avoca, Pennsylvania (nearest city)",ICOP32SHA,ICOP,1,2094,V,E,False
+2011-07-31,29.76,-95.37,Not Sighted,NE,324,"Houston, Texas (nearest city)",ICOP32RAM,ICOP,1,2023,I,E,False
+2011-07-31,30.68,-104.02,Sighted,NE,325,"Fort Davis, Texas (nearest city)",ICOP32RAM,ICOP,1,2024,V,E,False
+2011-07-31,34.08,-117.25,Sighted,OA,326,"Loma Linda, California (nearest city)",ICOP32RAM,ICOP,1,2036,V,E,False
+2011-07-31,40.26,-74.28,Not Sighted,NE,327,"Freehold, New Jersey (nearest city)",ICOP32RAM,ICOP,1,2038,I,E,False
+2011-08-01,37.23,-80.41,Sighted,NE,328,"Blacksburg, Virginia (nearest city)",ICOP32RAM,ICOP,1,2037,V,E,False
+2011-08-29,37.23,-80.41,Not Sighted,NE,329,"Blacksburg, Virginia (nearest city)",ICOP32SHW,ICOP,1,2119,I,E,False
+2011-08-30,37.23,-80.41,Sighted,NE,330,"Blacksburg, Virginia (nearest city)",ICOP32SHW,ICOP,1,2120,V,E,False
+2011-08-30,41.34,-75.73,Sighted,NE,331,"Avoca, Pennsylvania (nearest city)",ICOP32SHW,ICOP,1,2121,V,E,False
+2011-09-28,29.65,-82.32,Sighted,NE,332,"Gainesville, Florida (nearest city)",ICOP32KEA,ICOP,1,1939,V,E,False
+2011-09-28,37.23,-80.41,Sighted,NE,333,"Blacksburg, Virginia (nearest city)",ICOP32KEA,ICOP,1,1943,V,E,False
+2011-10-25,37.23,-80.41,Sighted,NE,334,"Blacksburg, Virginia (nearest city)",ICOP32HEJ,ICOP,1,1879,V,M,False
+2011-10-27,29.65,-82.32,Sighted,NE,335,"Gainesville, Florida (nearest city)",ICOP32HEJ,ICOP,1,1874,V,E,False
+2011-10-27,37.27,-79.94,Not Sighted,NE,336,"Roanoke, Virginia (nearest city)",ICOP32HEJ,ICOP,1,1880,I,E,False
+2011-11-25,30.68,-104.02,Not Sighted,NE,337,"Fort Davis, Texas (nearest city)",ICOP33MUH,ICOP,1,2232,I,E,False
+2011-11-25,37.23,-80.41,Not Sighted,NE,338,"Blacksburg, Virginia (nearest city)",ICOP33MUH,ICOP,1,2239,I,E,False
+2011-11-26,37.23,-80.41,Sighted,OA,339,"Blacksburg, Virginia (nearest city)",ICOP33MUH,ICOP,1,2240,V,E,False
+2011-12-25,37.23,-80.41,Sighted,NE,340,"Blacksburg, Virginia (nearest city)",ICOP33SAF,ICOP,1,2366,V,E,False
+2012-01-23,37.23,-80.41,Not Sighted,NE,341,"Blacksburg, Virginia (nearest city)",ICOP33RAA,ICOP,1,2263,I,E,False
+2012-01-24,37.27,-79.94,Sighted,NE,342,"Roanoke, Virginia (nearest city)",ICOP33RAA,ICOP,1,2264,V,E,False
+2012-02-21,32.22,-110.97,Not Sighted,NE,343,"South Tucson, Arizona (nearest city)",ICOP33RAT,ICOP,1,2340,I,M,False
+2012-02-22,30.68,-104.02,Sighted,NE,344,"Fort Davis, Texas (nearest city)",ICOP33RAT,ICOP,1,2338,V,E,False
+2012-02-22,37.23,-80.41,Not Sighted,NE,345,"Blacksburg, Virginia (nearest city)",ICOP33RAT,ICOP,1,2347,I,E,False
+2012-03-22,32.22,-110.97,Sighted,OA,346,"South Tucson, Arizona (nearest city)",ICOP33JUA,ICOP,1,2168,V,E,False
+2012-03-23,30.68,-104.02,Sighted,NE,347,"Fort Davis, Texas (nearest city)",ICOP33JUA,ICOP,1,2167,V,E,False
+2012-03-23,37.23,-80.41,Not Sighted,NE,348,"Blacksburg, Virginia (nearest city)",ICOP33JUA,ICOP,1,2177,I,E,False
+2012-04-21,32.22,-110.97,Sighted,OA,349,"South Tucson, Arizona (nearest city)",ICOP33JUT,ICOP,1,2191,V,E,False
+2012-04-22,37.23,-80.41,Not Sighted,NE,350,"Blacksburg, Virginia (nearest city)",ICOP33JUT,ICOP,1,2196,I,E,False
+2012-05-21,34.74,-111.91,Sighted,OA,351,"Cornville, Arizona (nearest city)",ICOP33RAJ,ICOP,1,2284,V,E,False
+2012-05-21,38.45,-78.87,Not Sighted,NE,352,"Harrisonburg, Virginia (nearest city)",ICOP33RAJ,ICOP,1,2286,I,E,False
+2012-06-18,32.22,-110.97,Not Sighted,NE,353,"South Tucson, Arizona (nearest city)",ICOP33SHA,ICOP,1,2383,I,M,False
+2012-06-20,37.23,-80.41,Sighted,OA,354,"Blacksburg, Virginia (nearest city)",ICOP33SHA,ICOP,1,2388,V,E,False
+2012-07-18,32.22,-110.97,Not Sighted,NE,355,"South Tucson, Arizona (nearest city)",ICOP33RAM,ICOP,1,2316,I,M,False
+2012-07-19,32.22,-110.97,Not Sighted,NE,356,"South Tucson, Arizona (nearest city)",ICOP33RAM,ICOP,1,2317,I,E,False
+2012-07-19,37.23,-80.41,Not Sighted,NE,357,"Blacksburg, Virginia (nearest city)",ICOP33RAM,ICOP,1,2323,I,E,False
+2012-07-20,37.23,-80.41,Sighted,NE,358,"Blacksburg, Virginia (nearest city)",ICOP33RAM,ICOP,1,2324,V,E,False
+2012-08-18,37.23,-80.41,Not Sighted,NE,359,"Blacksburg, Virginia (nearest city)",ICOP33SHW,ICOP,1,2419,I,E,False
+2012-09-16,32.22,-110.97,Not Sighted,NE,360,"South Tucson, Arizona (nearest city)",ICOP33KEA,ICOP,1,2217,I,E,False
+2012-10-16,37.23,-80.41,Sighted,NE,361,"Blacksburg, Virginia (nearest city)",ICOP33HEJ,ICOP,1,2152,V,E,False
+2012-11-13,32.22,-110.97,Not Sighted,NE,362,"South Tucson, Arizona (nearest city)",ICOP34MUH,ICOP,1,2557,I,M,False
+2012-11-14,37.23,-80.41,Not Sighted,NE,363,"Blacksburg, Virginia (nearest city)",ICOP34MUH,ICOP,1,2564,I,E,False
+2012-11-15,37.13,-80.41,Sighted,NE,364,"Christiansburg, Virginia (nearest city)",ICOP34MUH,ICOP,1,2563,V,E,False
+2012-12-13,37.23,-80.41,Not Sighted,NE,365,"Blacksburg, Virginia (nearest city)",ICOP34SAF,ICOP,1,2705,I,E,False
+2012-12-14,37.23,-80.41,Sighted,NE,366,"Blacksburg, Virginia (nearest city)",ICOP34SAF,ICOP,1,2706,V,E,False
+2013-01-12,37.23,-80.41,Sighted,NE,367,"Blacksburg, Virginia (nearest city)",ICOP34RAA,ICOP,1,2592,V,E,False
+2013-02-10,32.22,-110.97,Sighted,OA,368,"South Tucson, Arizona (nearest city)",ICOP34RAT,ICOP,1,2673,V,E,False
+2013-02-10,37.23,-80.41,Not Sighted,NE,369,"Blacksburg, Virginia (nearest city)",ICOP34RAT,ICOP,1,2679,I,E,False
+2013-02-11,37.23,-80.41,Sighted,NE,370,"Blacksburg, Virginia (nearest city)",ICOP34RAT,ICOP,1,2680,V,E,False
+2013-03-10,37.23,-80.41,Sighted,NE,371,"Blacksburg, Virginia (nearest city)",ICOP34JUA,ICOP,1,2484,V,M,False
+2013-03-12,37.23,-80.41,Sighted,NE,372,"Blacksburg, Virginia (nearest city)",ICOP34JUA,ICOP,1,2485,V,E,False
+2013-05-10,29.76,-95.37,Not Sighted,NE,373,"Houston, Texas (nearest city)",ICOP34RAJ,ICOP,1,2610,I,E,False
+2013-05-11,37.23,-80.41,Sighted,NE,374,"Blacksburg, Virginia (nearest city)",ICOP34RAJ,ICOP,1,2615,V,E,False
+2013-06-09,37.23,-80.41,Not Sighted,NE,375,"Blacksburg, Virginia (nearest city)",ICOP34SHA,ICOP,1,2732,I,E,False
+2013-06-10,37.23,-80.41,Sighted,NE,376,"Blacksburg, Virginia (nearest city)",ICOP34SHA,ICOP,1,2733,V,E,False
+2013-07-08,32.72,-117.16,Not Sighted,NE,377,"San Diego, California (nearest city)",ICOP34RAM,ICOP,1,2649,I,E,False
+2013-07-08,37.23,-80.41,Not Sighted,NE,378,"Blacksburg, Virginia (nearest city)",ICOP34RAM,ICOP,1,2653,I,E,False
+2013-07-09,37.23,-80.41,Sighted,OA,379,"Blacksburg, Virginia (nearest city)",ICOP34RAM,ICOP,1,2654,V,E,False
+2013-07-10,30.68,-104.02,Not Sighted,NE,380,"Fort Davis, Texas (nearest city)",ICOP34JUT,ICOP,1,2500,I,E,False
+2013-07-10,32.22,-110.97,Sighted,OA,381,"South Tucson, Arizona (nearest city)",ICOP34JUT,ICOP,1,2501,V,E,False
+2013-07-10,37.23,-80.41,Not Sighted,NE,382,"Blacksburg, Virginia (nearest city)",ICOP34JUT,ICOP,1,2505,I,E,False
+2013-07-11,37.23,-80.41,Not Sighted,NE,383,"Blacksburg, Virginia (nearest city)",ICOP34JUT,ICOP,1,2506,I,E,False
+2013-08-05,30.27,-97.74,Sighted,NE,384,"Austin, Texas (nearest city)",ICOP34SHW,ICOP,1,2770,V,M,False
+2013-08-07,32.22,-110.97,Not Sighted,NE,385,"South Tucson, Arizona (nearest city)",ICOP34SHW,ICOP,1,2774,I,E,False
+2013-08-07,37.23,-80.41,Not Sighted,NE,386,"Blacksburg, Virginia (nearest city)",ICOP34SHW,ICOP,1,2784,I,E,False
+2013-09-06,37.23,-80.41,Not Sighted,NE,387,"Blacksburg, Virginia (nearest city)",ICOP34KEA,ICOP,1,2529,I,E,False
+2013-10-04,32.22,-110.97,Not Sighted,NE,388,"South Tucson, Arizona (nearest city)",ICOP34HEJ,ICOP,1,2449,I,M,False
+2013-10-05,30.68,-104.02,Not Sighted,NE,389,"Fort Davis, Texas (nearest city)",ICOP34HEJ,ICOP,1,2448,I,E,False
+2013-10-06,37.23,-80.41,Sighted,NE,390,"Blacksburg, Virginia (nearest city)",ICOP34HEJ,ICOP,1,2455,V,E,False
+2013-11-03,32.22,-110.97,Not Sighted,NE,391,"South Tucson, Arizona (nearest city)",ICOP35MUH,ICOP,1,2932,I,E,False
+2013-11-04,37.23,-80.41,Sighted,NE,392,"Blacksburg, Virginia (nearest city)",ICOP35MUH,ICOP,1,2938,V,E,False
+2013-12-03,37.23,-80.41,Not Sighted,NE,393,"Blacksburg, Virginia (nearest city)",ICOP35SAF,ICOP,1,3118,I,E,False
+2014-01-01,30.68,-104.02,Sighted,OA,394,"Fort Davis, Texas (nearest city)",ICOP35RAA,ICOP,1,2967,V,E,False
+2014-01-01,37.23,-80.41,Not Sighted,NE,395,"Blacksburg, Virginia (nearest city)",ICOP35RAA,ICOP,1,2977,I,E,False
+2014-01-29,37.23,-80.41,Sighted,NE,396,"Blacksburg, Virginia (nearest city)",ICOP35RAT,ICOP,1,3085,V,M,False
+2014-01-31,37.23,-80.41,Sighted,NE,397,"Blacksburg, Virginia (nearest city)",ICOP35RAT,ICOP,1,3086,V,E,False
+2014-03-01,37.23,-80.41,Not Sighted,NE,398,"Blacksburg, Virginia (nearest city)",ICOP35JUA,ICOP,1,2846,I,E,False
+2014-03-31,37.23,-80.41,Sighted,NE,399,"Blacksburg, Virginia (nearest city)",ICOP35JUT,ICOP,1,2873,V,E,False
+2014-03-31,37.53,-77.48,Sighted,NE,400,"Richmond, Virginia (nearest city)",ICOP35JUT,ICOP,1,2874,V,E,False
+2014-04-29,30.68,-104.02,Sighted,OA,401,"Fort Davis, Texas (nearest city)",ICOP35RAJ,ICOP,1,3002,V,E,False
+2014-04-29,32.22,-110.97,Sighted,OA,402,"South Tucson, Arizona (nearest city)",ICOP35RAJ,ICOP,1,3004,V,E,False
+2014-04-30,41.34,-75.73,Sighted,NE,403,"Avoca, Pennsylvania (nearest city)",ICOP35RAJ,ICOP,1,3014,V,E,False
+2014-05-29,37.23,-80.41,Sighted,NE,404,"Blacksburg, Virginia (nearest city)",ICOP35SHA,ICOP,1,3153,V,E,False
+2014-06-26,32.22,-110.97,Not Sighted,NE,405,"South Tucson, Arizona (nearest city)",ICOP35RAM,ICOP,1,3045,I,M,False
+2014-06-27,32.22,-110.97,Sighted,OA,406,"South Tucson, Arizona (nearest city)",ICOP35RAM,ICOP,1,3046,V,E,False
+2014-06-28,37.23,-80.41,Not Sighted,NE,407,"Blacksburg, Virginia (nearest city)",ICOP35RAM,ICOP,1,3057,I,E,False
+2014-07-27,37.23,-80.41,Not Sighted,NE,408,"Blacksburg, Virginia (nearest city)",ICOP35SHW,ICOP,1,3198,I,E,False
+2014-07-28,37.23,-80.41,Not Sighted,NE,409,"Blacksburg, Virginia (nearest city)",ICOP35SHW,ICOP,1,3199,I,E,False
+2014-08-26,37.23,-80.41,Not Sighted,NE,410,"Blacksburg, Virginia (nearest city)",ICOP35KEA,ICOP,1,2907,I,E,False
+2014-08-27,37.23,-80.41,Sighted,NE,411,"Blacksburg, Virginia (nearest city)",ICOP35KEA,ICOP,1,2908,V,E,False
+2014-09-25,37.23,-80.41,Sighted,NE,412,"Blacksburg, Virginia (nearest city)",ICOP35HEJ,ICOP,1,2820,V,E,False
+2014-10-24,37.23,-80.41,Sighted,NE,413,"Blacksburg, Virginia (nearest city)",ICOP36MUH,ICOP,1,3349,V,E,False
+2014-10-25,29.62,-95.63,Sighted,NE,414,"Sugar Land, Texas (nearest city)",ICOP36MUH,ICOP,1,3340,V,E,False
+2014-10-25,37.23,-80.41,Sighted,NE,415,"Blacksburg, Virginia (nearest city)",ICOP36MUH,ICOP,1,3350,V,E,False
+2014-11-22,32.22,-110.97,Not Sighted,NE,416,"South Tucson, Arizona (nearest city)",ICOP36SAF,ICOP,1,3497,I,E,False
+2014-11-23,37.23,-80.41,Not Sighted,NE,417,"Blacksburg, Virginia (nearest city)",ICOP36SAF,ICOP,1,3501,I,E,False
+2014-12-22,37.23,-80.41,Not Sighted,NE,418,"Blacksburg, Virginia (nearest city)",ICOP36RAA;ICOP36RAA,ICOP,2,3374,I,E,False
+2015-01-19,37.23,-80.41,Sighted,NE,419,"Blacksburg, Virginia (nearest city)",ICOP36RAT,ICOP,1,3466,V,M,False
+2015-01-20,37.23,-80.41,Not Sighted,NE,420,"Blacksburg, Virginia (nearest city)",ICOP36RAT,ICOP,1,3467,I,E,False
+2015-01-21,37.23,-80.41,Sighted,NE,421,"Blacksburg, Virginia (nearest city)",ICOP36RAT,ICOP,1,3468,V,E,False
+2015-02-18,32.22,-110.97,Sighted,OA,422,"South Tucson, Arizona (nearest city)",ICOP36JUA,ICOP,1,3260,V,M,False
+2015-02-19,37.13,-80.41,Sighted,NE,423,"Christiansburg, Virginia (nearest city)",ICOP36JUA,ICOP,1,3263,V,E,False
+2015-03-20,37.23,-80.41,Not Sighted,NE,424,"Blacksburg, Virginia (nearest city)",ICOP36JUT,ICOP,1,3284,I,E,False
+2015-03-21,37.23,-80.41,Sighted,NE,425,"Blacksburg, Virginia (nearest city)",ICOP36JUT,ICOP,1,3285,V,E,False
+2015-05-18,37.23,-80.41,Not Sighted,NE,426,"Blacksburg, Virginia (nearest city)",ICOP36SHA,ICOP,1,3546,I,E,False
+2015-05-19,37.23,-80.41,Sighted,NE,427,"Blacksburg, Virginia (nearest city)",ICOP36SHA,ICOP,1,3547,V,E,False
+2015-06-17,33.59,-117.24,Sighted,NE,428,"Wildomar, California (nearest city)",ICOP36RAM,ICOP,1,3438,V,E,False
+2015-07-16,33.79,-118.4,Not Sighted,NE,429,"Palos Verdes Estates, California (nearest city)",ICOP36SHW,ICOP,1,3590,I,E,False
+2015-07-16,37.23,-80.41,Not Sighted,NE,430,"Blacksburg, Virginia (nearest city)",ICOP36SHW,ICOP,1,3595,I,E,False
+2015-07-17,37.23,-80.41,Sighted,NE,431,"Blacksburg, Virginia (nearest city)",ICOP36SHW,ICOP,1,3596,V,E,False
+2015-08-15,37.23,-80.41,Not Sighted,NE,432,"Blacksburg, Virginia (nearest city)",ICOP36KEA,ICOP,1,3307,I,E,False
+2015-08-16,37.23,-80.41,Sighted,NE,433,"Blacksburg, Virginia (nearest city)",ICOP36KEA,ICOP,1,3308,V,E,False
+2015-09-12,32.22,-110.97,Not Sighted,NE,434,"South Tucson, Arizona (nearest city)",ICOP36HEJ,ICOP,1,3236,I,M,False
+2015-09-14,37.23,-80.41,Sighted,NE,435,"Blacksburg, Virginia (nearest city)",ICOP36HEJ,ICOP,1,3240,V,E,False
+2015-10-13,37.23,-80.41,Not Sighted,NE,436,"Blacksburg, Virginia (nearest city)",ICOP37MUH,ICOP,1,3722,I,E,False
+2015-10-14,37.23,-80.41,Sighted,NE,437,"Blacksburg, Virginia (nearest city)",ICOP37MUH,ICOP,1,3723,V,E,False
+2015-11-12,37.23,-80.41,Sighted,NE,438,"Blacksburg, Virginia (nearest city)",ICOP37SAF,ICOP,1,3868,V,E,False
+2015-12-11,30.68,-104.02,Not Sighted,NE,439,"Fort Davis, Texas (nearest city)",ICOP37RAA,ICOP,1,3739,I,E,False
+2015-12-12,37.23,-80.41,Sighted,NE,440,"Blacksburg, Virginia (nearest city)",ICOP37RAA,ICOP,1,3746,V,E,False
+2016-01-10,37.23,-80.41,Not Sighted,NE,441,"Blacksburg, Virginia (nearest city)",ICOP37RAT,ICOP,1,3846,I,E,False
+2016-01-11,37.23,-80.41,Sighted,NE,442,"Blacksburg, Virginia (nearest city)",ICOP37RAT,ICOP,1,3847,V,E,False
+2016-03-09,37.23,-80.41,Sighted,NE,443,"Blacksburg, Virginia (nearest city)",ICOP37JUT,ICOP,1,3673,V,E,False
+2016-04-08,37.23,-80.41,Sighted,NE,444,"Blacksburg, Virginia (nearest city)",ICOP37RAJ,ICOP,1,3776,V,E,False
+2016-05-07,37.23,-80.41,Sighted,NE,445,"Blacksburg, Virginia (nearest city)",ICOP37SHA,ICOP,1,3893,V,E,False
+2016-06-05,30.68,-104.02,Sighted,OA,446,"Fort Davis, Texas (nearest city)",ICOP37RAM,ICOP,1,3805,V,E,False
+2016-06-05,37.23,-80.41,Not Sighted,NE,447,"Blacksburg, Virginia (nearest city)",ICOP37RAM,ICOP,1,3820,I,E,False
+2016-06-06,37.23,-80.41,Sighted,NE,448,"Blacksburg, Virginia (nearest city)",ICOP37RAM,ICOP,1,3821,V,E,False
+2016-07-05,37.23,-80.41,Sighted,NE,449,"Blacksburg, Virginia (nearest city)",ICOP37SHW,ICOP,1,3930,V,E,False
+2016-08-03,37.23,-80.41,Not Sighted,NE,450,"Blacksburg, Virginia (nearest city)",ICOP37KEA,ICOP,1,3703,I,E,False
+2016-09-02,33.59,-117.24,Sighted,NE,451,"Wildomar, California (nearest city)",ICOP37HEJ,ICOP,1,3627,V,E,False
+2016-09-02,37.23,-80.41,Sighted,NE,452,"Blacksburg, Virginia (nearest city)",ICOP37HEJ,ICOP,1,3634,V,E,False
+2016-10-01,30.68,-104.02,Sighted,OA,453,"Fort Davis, Texas (nearest city)",ICOP38MUH,ICOP,1,4012,V,E,False
+2016-10-01,37.23,-80.41,Not Sighted,NE,454,"Blacksburg, Virginia (nearest city)",ICOP38MUH,ICOP,1,4021,I,E,False
+2016-10-02,37.23,-80.41,Sighted,NE,455,"Blacksburg, Virginia (nearest city)",ICOP38MUH,ICOP,1,4022,V,E,False
+2016-10-31,37.23,-80.41,Not Sighted,NE,456,"Blacksburg, Virginia (nearest city)",ICOP38SAF,ICOP,1,4156,I,E,False
+2016-11-29,37.23,-80.41,Not Sighted,NE,457,"Blacksburg, Virginia (nearest city)",ICOP38RAA,ICOP,1,4049,I,E,False
+2016-11-30,33.59,-117.24,Sighted,NE,458,"Wildomar, California (nearest city)",ICOP38RAA,ICOP,1,4045,V,E,False
+2016-12-30,37.23,-80.41,Sighted,NE,459,"Blacksburg, Virginia (nearest city)",ICOP38RAT,ICOP,1,4131,V,E,False
+2017-01-28,37.23,-80.41,Sighted,NE,460,"Blacksburg, Virginia (nearest city)",ICOP38JUA,ICOP,1,3962,V,E,False
+2017-02-27,37.23,-80.41,Not Sighted,NE,461,"Blacksburg, Virginia (nearest city)",ICOP38JUT,ICOP,1,3977,I,E,False
+2017-04-26,30.68,-104.02,Not Sighted,NE,462,"Fort Davis, Texas (nearest city)",ICOP38SHA,ICOP,1,4173,I,E,False
+2017-04-27,37.23,-80.43,Sighted,NE,463,"Blacksburg, Virginia (nearest city)",ICOP38SHA,ICOP,1,4178,V,E,False
+2017-05-26,37.23,-80.41,Sighted,NE,464,"Blacksburg, Virginia (nearest city)",ICOP38RAM,ICOP,1,4105,V,E,False
+2017-06-23,32.22,-110.97,Not Sighted,NE,465,"South Tucson, Arizona (nearest city)",ICOP38SHW,ICOP,1,4202,I,M,False
+2017-06-24,32.22,-110.97,Sighted,OA,466,"South Tucson, Arizona (nearest city)",ICOP38SHW,ICOP,1,4203,V,E,False
+2017-06-24,37.23,-80.41,Sighted,OA,467,"Blacksburg, Virginia (nearest city)",ICOP38SHW,ICOP,1,4214,V,E,False
+2017-06-25,37.23,-80.41,Sighted,NE,468,"Blacksburg, Virginia (nearest city)",ICOP38SHW,ICOP,1,4215,V,E,False
+2017-08-22,37.23,-80.41,Not Sighted,NE,469,"Blacksburg, Virginia (nearest city)",ICOP38HEJ,ICOP,1,3950,I,E,False
+2017-08-23,37.23,-80.41,Sighted,NE,470,"Blacksburg, Virginia (nearest city)",ICOP38HEJ,ICOP,1,3951,V,E,False
+2017-09-19,32.22,-110.97,Not Sighted,NE,471,"South Tucson, Arizona (nearest city)",ICOP39MUH,ICOP,1,4309,I,M,False
+2017-09-20,32.22,-110.97,Not Sighted,NE,472,"South Tucson, Arizona (nearest city)",ICOP39MUH,ICOP,1,4310,I,E,False
+2017-09-21,37.23,-80.41,Sighted,NE,473,"Blacksburg, Virginia (nearest city)",ICOP39MUH,ICOP,1,4316,V,E,False
+2017-10-18,37.23,-80.41,Sighted,NE,474,"Blacksburg, Virginia (nearest city)",ICOP39SAF,ICOP,1,4435,V,M,False
+2017-10-20,37.23,-80.41,Sighted,NE,475,"Blacksburg, Virginia (nearest city)",ICOP39SAF,ICOP,1,4434,V,E,False
+2017-11-17,37.23,-80.41,Sighted,NE,476,"Blacksburg, Virginia (nearest city)",ICOP39RAA,ICOP,1,4341,V,M,False
+2017-11-19,37.23,-80.41,Not Sighted,NE,477,"Blacksburg, Virginia (nearest city)",ICOP39RAA,ICOP,1,4342,I,E,False
+2017-12-18,37.23,-80.41,Not Sighted,NE,478,"Blacksburg, Virginia (nearest city)",ICOP39RAT,ICOP,1,4411,I,E,False
+2017-12-19,37.13,-80.41,Sighted,NE,479,"Christiansburg, Virginia (nearest city)",ICOP39RAT,ICOP,1,4410,V,E,False
+2018-01-17,37.23,-80.41,Not Sighted,NE,480,"Blacksburg, Virginia (nearest city)",ICOP39JUA,ICOP,1,4257,I,E,False
+2018-01-18,37.23,-80.41,Sighted,NE,481,"Blacksburg, Virginia (nearest city)",ICOP39JUA,ICOP,1,4258,V,E,False
+2018-01-18,37.23,-80.41,Sighted,OA,482,"Blacksburg, Virginia (nearest city)",ICOP39JUA,ICOP,1,4259,V,E,False
+2018-03-18,37.23,-80.41,Sighted,NE,483,"Blacksburg, Virginia (nearest city)",ICOP39RAJ,ICOP,1,4355,V,E,False
+2018-03-18,37.23,-80.41,Sighted,OA,484,"Blacksburg, Virginia (nearest city)",ICOP39RAJ,ICOP,1,4356,V,E,False
+2018-04-16,37.23,-80.41,Not Sighted,NE,485,"Blacksburg, Virginia (nearest city)",ICOP39SHA,ICOP,1,4453,I,E,False
+2018-05-15,32.22,-110.97,Not Sighted,NE,486,"South Tucson, Arizona (nearest city)",ICOP39RAM,ICOP,1,4380,I,E,False
+2018-05-15,36.06,-94.16,Not Sighted,NE,487,"Fayetteville, Arkansas (nearest city)",ICOP39RAM,ICOP,1,4393,I,E,False
+2018-06-14,36.06,-94.16,Sighted,NE,488,"Fayetteville, Arkansas (nearest city)",ICOP39SHW,ICOP,1,4486,V,E,False
+2018-06-14,37.23,-80.41,Sighted,NE,489,"Blacksburg, Virginia (nearest city)",ICOP39SHW,ICOP,1,4488,V,E,False
+2018-07-13,36.06,-94.16,Not Sighted,NE,490,"Fayetteville, Arkansas (nearest city)",ICOP39KEA,ICOP,1,4294,I,E,False
+2018-07-13,37.23,-80.41,Not Sighted,NE,491,"Blacksburg, Virginia (nearest city)",ICOP39KEA,ICOP,1,4295,I,E,False
+2018-07-14,37.23,-80.41,Sighted,NE,492,"Blacksburg, Virginia (nearest city)",ICOP39KEA,ICOP,1,4296,V,E,False
+2018-08-12,37.23,-80.41,Sighted,NE,493,"Blacksburg, Virginia (nearest city)",ICOP39HEJ,ICOP,1,4239,V,E,False
+2018-09-10,37.23,-80.41,Not Sighted,NE,494,"Blacksburg, Virginia (nearest city)",ICOP40MUH,ICOP,1,4623,I,E,False
+2018-11-07,32.22,-110.97,Not Sighted,NE,495,"South Tucson, Arizona (nearest city)",ICOP40RAA,ICOP,1,4639,I,E,False
+2019-01-06,37.23,-80.41,Not Sighted,NE,496,"Blacksburg, Virginia (nearest city)",ICOP40JUA,ICOP,1,4551,I,E,False
+2019-01-07,37.23,-80.41,Sighted,NE,497,"Blacksburg, Virginia (nearest city)",ICOP40JUA,ICOP,1,4552,V,E,False
+2019-02-05,37.23,-80.41,Sighted,OA,498,"Blacksburg, Virginia (nearest city)",ICOP40JUT,ICOP,1,4573,V,E,False
+2019-03-05,32.22,-110.97,Not Sighted,NE,499,"South Tucson, Arizona (nearest city)",ICOP40RAJ,ICOP,1,4657,I,M,False
+2019-03-07,37.23,-80.41,Not Sighted,NE,500,"Blacksburg, Virginia (nearest city)",ICOP40RAJ,ICOP,1,4660,I,E,False
+2019-04-06,37.23,-80.41,Sighted,NE,501,"Blacksburg, Virginia (nearest city)",ICOP40SHA,ICOP,1,4750,V,E,False
+2019-05-05,37.23,-80.41,Sighted,OA,502,"Blacksburg, Virginia (nearest city)",ICOP40RAM,ICOP,1,4695,V,E,False
+2019-06-03,37.23,-80.41,Not Sighted,NE,503,"Blacksburg, Virginia (nearest city)",ICOP40SHW,ICOP,1,4817,I,E,False
+2019-06-04,37.23,-80.41,Sighted,NE,504,"Blacksburg, Virginia (nearest city)",ICOP40SHW,ICOP,1,4818,V,E,False
+2019-07-03,37.23,-80.41,Not Sighted,NE,505,"Blacksburg, Virginia (nearest city)",ICOP40KEA,ICOP,1,4599,I,E,False
+2019-08-01,37.23,-80.41,Not Sighted,NE,506,"Blacksburg, Virginia (nearest city)",ICOP40HEJ,ICOP,1,4533,I,E,False
+2019-08-02,37.23,-80.41,Sighted,NE,507,"Blacksburg, Virginia (nearest city)",ICOP40HEJ,ICOP,1,4534,V,E,False
+2019-08-30,37.23,-80.41,Not Sighted,NE,508,"Blacksburg, Virginia (nearest city)",ICOP41MUH,ICOP,1,4999,I,E,False
+2019-08-31,37.23,-80.41,Sighted,OA,509,"Blacksburg, Virginia (nearest city)",ICOP41MUH,ICOP,1,5000,V,E,False
+2019-08-31,37.23,-80.41,Sighted,NE,510,"Blacksburg, Virginia (nearest city)",ICOP41MUH,ICOP,1,5001,V,E,False
+2019-09-29,37.23,-80.41,Sighted,OA,511,"Blacksburg, Virginia (nearest city)",ICOP41SAF,ICOP,1,5170,V,E,False
+2019-10-28,37.23,-80.41,Sighted,OA,512,"Blacksburg, Virginia (nearest city)",ICOP41RAA,ICOP,1,5027,V,E,False
+2019-11-25,37.23,-80.41,Sighted,NE,513,"Blacksburg, Virginia (nearest city)",ICOP41RAT,ICOP,1,5146,V,M,False
+2019-11-27,37.23,-80.41,Sighted,NE,514,"Blacksburg, Virginia (nearest city)",ICOP41RAT,ICOP,1,5147,V,E,False
+2019-12-27,37.13,-80.41,Sighted,NE,515,"Christiansburg, Virginia (nearest city)",ICOP41JUA,ICOP,1,4897,V,E,False
+2020-01-26,37.23,-80.41,Sighted,NE,516,"Blacksburg, Virginia (nearest city)",ICOP41JUT,ICOP,1,4923,V,E,False
+2020-03-24,32.22,-110.97,Not Sighted,NE,517,"South Tucson, Arizona (nearest city)",ICOP41SHA,ICOP,1,5196,I,E,False
+2020-03-25,37.23,-80.41,Sighted,NE,518,"Blacksburg, Virginia (nearest city)",ICOP41SHA,ICOP,1,5211,V,E,False
+2020-04-23,32.22,-110.97,Sighted,OA,519,"South Tucson, Arizona (nearest city)",ICOP41RAM,ICOP,1,5091,V,E,False
+2020-04-23,37.23,-80.41,Not Sighted,NE,520,"Blacksburg, Virginia (nearest city)",ICOP41RAM,ICOP,1,5109,I,E,False
+2020-04-24,37.23,-80.41,Sighted,NE,521,"Blacksburg, Virginia (nearest city)",ICOP41RAM,ICOP,1,5110,V,E,False
+2020-05-23,37.23,-80.41,Sighted,NE,522,"Blacksburg, Virginia (nearest city)",ICOP41SHW,ICOP,1,5276,V,E,False
+2020-06-21,32.22,-110.97,Sighted,OA,523,"South Tucson, Arizona (nearest city)",ICOP41KEA,ICOP,1,4945,V,E,False
+2020-06-21,37.23,-80.41,Not Sighted,NE,524,"Blacksburg, Virginia (nearest city)",ICOP41KEA,ICOP,1,4963,I,E,False
+2020-06-22,37.23,-80.41,Sighted,NE,525,"Blacksburg, Virginia (nearest city)",ICOP41KEA,ICOP,1,4964,V,E,False
+2020-07-19,42.36,-71.06,Sighted,NE,526,"Boston, Massachusetts (nearest city)",ICOP41HEJ,ICOP,1,4867,V,M,False
+2020-07-21,37.13,-80.41,Not Sighted,NE,527,"Christiansburg, Virginia (nearest city)",ICOP41HEJ,ICOP,1,4866,I,E,False
+2020-07-21,42.36,-71.06,Sighted,NE,528,"Boston, Massachusetts (nearest city)",ICOP41HEJ,ICOP,1,4868,V,E,False
+2020-08-18,32.39,-110.97,Sighted,OA,529,"Oro Valley, Arizona (nearest city)",ICOP42MUH,ICOP,1,5469,V,M,False
+2020-08-18,37.23,-80.41,Sighted,OA,530,"Blacksburg, Virginia (nearest city)",ICOP42MUH,ICOP,1,5489,V,M,False
+2020-08-19,32.39,-110.97,Sighted,OA,531,"Oro Valley, Arizona (nearest city)",ICOP42MUH,ICOP,1,5470,V,E,False
+2020-08-19,42.38,-72.03,Sighted,OA,532,"Oakham, Massachusetts (nearest city)",ICOP42MUH,ICOP,1,5491,V,E,False
+2020-08-20,37.23,-80.41,Sighted,OA,533,"Blacksburg, Virginia (nearest city)",ICOP42MUH,ICOP,1,5490,V,E,False
+2020-09-17,37.23,-80.41,Not Sighted,NE,534,"Blacksburg, Virginia (nearest city)",ICOP42SAF,ICOP,1,5706,I,E,False
+2020-09-17,42.38,-72.03,Not Sighted,NE,535,"Oakham, Massachusetts (nearest city)",ICOP42SAF,ICOP,1,5707,I,E,False
+2020-09-18,42.38,-72.03,Sighted,NE,536,"Oakham, Massachusetts (nearest city)",ICOP42SAF,ICOP,1,5708,V,E,False
+2020-10-15,37.23,-80.41,Sighted,NE,537,"Blacksburg, Virginia (nearest city)",ICOP42RAA,ICOP,1,5532,V,M,False
+2020-10-15,40.71,-74.01,Sighted,NE,538,"New York City, New York (nearest city)",ICOP42RAA,ICOP,1,5534,V,M,False
+2020-10-15,42.52,-70.9,Sighted,NE,539,"Salem, Massachusetts (nearest city)",ICOP42RAA,ICOP,1,5536,V,M,False
+2020-10-17,37.13,-80.41,Not Sighted,NE,540,"Christiansburg, Virginia (nearest city)",ICOP42RAA,ICOP,1,5531,I,E,False
+2020-10-17,42.38,-72.03,Sighted,NE,541,"Oakham, Massachusetts (nearest city)",ICOP42RAA,ICOP,1,5535,V,E,False
+2020-10-18,37.23,-80.41,Sighted,NE,542,"Blacksburg, Virginia (nearest city)",ICOP42RAA,ICOP,1,5533,V,E,False
+2020-11-14,37.23,-80.41,Sighted,OA,543,"Blacksburg, Virginia (nearest city)",ICOP42RAT,ICOP,1,5672,V,M,False
+2020-11-16,37.23,-80.41,Sighted,NE,544,"Blacksburg, Virginia (nearest city)",ICOP42RAT,ICOP,1,5673,V,E,False
+2020-12-13,37.23,-80.41,Sighted,NE,545,"Blacksburg, Virginia (nearest city)",ICOP42JUA,ICOP,1,5362,V,M,False
+2020-12-15,37.23,-80.41,Sighted,NE,546,"Blacksburg, Virginia (nearest city)",ICOP42JUA,ICOP,1,5363,V,E,False
+2020-12-15,42.36,-71.06,Sighted,NE,547,"Boston, Massachusetts (nearest city)",ICOP42JUA,ICOP,1,5365,V,E,False
+2021-01-13,32.22,-110.97,Not Sighted,NE,548,"South Tucson, Arizona (nearest city)",ICOP42JUT,ICOP,1,5386,I,E,False
+2021-01-13,37.23,-80.41,Not Sighted,NE,549,"Blacksburg, Virginia (nearest city)",ICOP42JUT,ICOP,1,5398,I,E,False
+2021-01-14,37.23,-80.41,Sighted,NE,550,"Blacksburg, Virginia (nearest city)",ICOP42JUT,ICOP,1,5399,V,E,False
+2021-02-12,37.23,-80.41,Not Sighted,NE,551,"Blacksburg, Virginia (nearest city)",ICOP42RAJ,ICOP,1,5568,I,E,False
+2021-02-12,42.36,-71.06,Not Sighted,NE,552,"Boston, Massachusetts (nearest city)",ICOP42RAJ,ICOP,1,5569,I,E,False
+2021-03-11,37.23,-80.41,Sighted,OA,553,"Blacksburg, Virginia (nearest city)",ICOP42SHA,ICOP,1,5759,V,M,False
+2021-03-14,37.23,-80.41,Not Sighted,NE,554,"Blacksburg, Virginia (nearest city)",ICOP42SHA,ICOP,1,5760,I,E,False
+2021-03-14,42.36,-71.06,Sighted,NE,555,"Boston, Massachusetts (nearest city)",ICOP42SHA,ICOP,1,5761,V,E,False
+2021-04-10,32.22,-110.97,Sighted,OA,556,"South Tucson, Arizona (nearest city)",ICOP42RAM,ICOP,1,5607,V,M,False
+2021-04-10,37.23,-80.41,Sighted,NE,557,"Blacksburg, Virginia (nearest city)",ICOP42RAM,ICOP,1,5633,V,M,False
+2021-04-12,32.22,-110.97,Sighted,NE,558,"South Tucson, Arizona (nearest city)",ICOP42RAM,ICOP,1,5606,V,E,False
+2021-04-12,37.23,-80.41,Not Sighted,NE,559,"Blacksburg, Virginia (nearest city)",ICOP42RAM,ICOP,1,5632,I,E,False
+2021-04-12,42.36,-71.06,Not Sighted,NE,560,"Boston, Massachusetts (nearest city)",ICOP42RAM,ICOP,1,5635,I,E,False
+2021-04-13,42.36,-71.06,Sighted,NE,561,"Boston, Massachusetts (nearest city)",ICOP42RAM,ICOP,1,5636,V,E,False
+2021-04-20,32.22,-110.97,Not Sighted,NE,562,"South Tucson, Arizona (nearest city)",ICOP33JUT,ICOP,1,2200,I,M,False
+2021-05-12,37.23,-80.41,Sighted,NE,563,"Blacksburg, Virginia (nearest city)",ICOP42SHW,ICOP,1,5828,V,E,False
+2021-05-12,42.36,-71.06,Sighted,NE,564,"Boston, Massachusetts (nearest city)",ICOP42SHW,ICOP,1,5830,V,E,False
+2021-06-10,42.36,-71.06,Not Sighted,NE,565,"Boston, Massachusetts (nearest city)",ICOP42KEA,ICOP,1,5439,I,M,False
+2021-07-09,32.22,-110.97,Not Sighted,NE,566,"South Tucson, Arizona (nearest city)",ICOP42HEJ,ICOP,1,5313,I,M,False
+2021-07-10,37.23,-80.41,Not Sighted,NE,567,"Blacksburg, Virginia (nearest city)",ICOP42HEJ,ICOP,1,5332,I,E,False
+2021-07-11,37.23,-80.41,Sighted,NE,568,"Blacksburg, Virginia (nearest city)",ICOP42HEJ,ICOP,1,5333,V,E,False
