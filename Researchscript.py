@@ -1,28 +1,23 @@
 import ephem
 import math
+import csv
 
 #Any variable with "T" infront of them means Topocentric
 
-def Yallop_qtest(ARCV, W', date): 
-    Person = ephem.Observer()
-    # strings for longitude and latitude so that they get read as degrees
-    Person.lat = ""
-    Person.lon = ""
-    Person.elevation = 
-    Person.
+def Yallop_qtest(date, location): 
+    #Topocentric part
+    Person = ephem.city(location)
+    Person.elevation = 0 # Yallop assumes sea level
+    Person.date = date + 12:00 
 
-    sun = ephem.Sun()
-    moon = ephem.Moon()
+    sun = ephem.Sun(Person)
+    moon = ephem.Moon(Person)
 
     ARCL = abs(moon.elong()) #To prevent the value coming out negative
 
-    D_sun = sun.compute(Observer)
-    D_Moon = moon.compute(Observer)
-
-    EarthRadius = 6378.137 #radius is in km
     Dist_Moon = moon.earth_distance * (ephem.meters_per_au/1000) #dividing by 1000 to convert to km
 
-    pie = math.asin(EarthRadius/Dist_Moon)
+    pie = math.asin(6378.137/Dist_Moon) #the number is Earth's radius in km. 
 
     Semi_Diameter = 0.27245*pie # This gives the apparent geocentric size of the moon, 0.27245 is the RadiusMoon/RadiusEarth
     TSemi_Diamter = Semi_Diameter*(1+(math.sin(h)*math.sin(pie))) # This adjusts the apparents size of moon from the surface as we are closer to the moons
