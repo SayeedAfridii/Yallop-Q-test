@@ -4,11 +4,13 @@ import csv
 
 #Any variable with "T" infront of them means Topocentric
 
-def Yallop_qtest(date, location): 
+def Yallop_qtest(longitude, latitude, date): 
     #Topocentric part
-    Person = ephem.city(location)
-    Person.elevation = 0 # Yallop assumes sea level
-    Person.date = date + 12:00 
+    Person = ephem.observer()
+    Person.lon = "longitude"
+    Person.lat = "latitude"
+    Person.elevation = 0 #Yallop assumes sea level
+    Person.pressure = 0 #Yallop ignores refraction for ARCV
 
     sun = ephem.Sun(Person)
     moon = ephem.Moon(Person)
@@ -21,9 +23,9 @@ def Yallop_qtest(date, location):
 
     Semi_Diameter = 0.27245*pie # This gives the apparent geocentric size of the moon, 0.27245 is the RadiusMoon/RadiusEarth
     TSemi_Diamter = Semi_Diameter*(1+(math.sin(h)*math.sin(pie))) # This adjusts the apparents size of moon from the surface as we are closer to the moons
-    w_p = TSemi_Diamter(1-math.cos(ARCL))
+    wp = TSemi_Diamter(1-math.cos(ARCL)) #Wp is topocentric width.
 
-    f(w_p) = 11.8371 - 6.3226 * w_p + 0.7319 * (w_p ** 2) - 0.1018 * (w_p ** 3) #This provides the minimum ARCV threshold for given topocentric crescent width.
+    f(wp) = 11.8371 - 6.3226 * w_p + 0.7319 * (w_p ** 2) - 0.1018 * (w_p ** 3) #This provides the minimum ARCV threshold for given topocentric crescent width.
     q-test = (ARCV - f(w_p))/10
         if q-test>+0.216:
             print("(A) easily visible to the unaided eye")
