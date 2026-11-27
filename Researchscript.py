@@ -1,7 +1,17 @@
+import argparse
+from datetime import datetime
 import ephem
 import math
 
 #Any variable with "T" infront of them means Topocentric
+
+def parse_date(value):
+    try:
+        datetime.strptime(value, "%Y-%m-%d")
+    except ValueError as error:
+        raise argparse.ArgumentTypeError("date must use YYYY-MM-DD format") from error
+    return value
+
 
 def Yallop_qtest(longitude, latitude, date): 
     #Topocentric part
@@ -50,3 +60,20 @@ def Yallop_qtest(longitude, latitude, date):
         print("(F) Not visible below the Danjon limit")
 
     return qtest
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Calculate the Yallop q-test for a location and date."
+    )
+    parser.add_argument("longitude", type=float, help="longitude in decimal degrees")
+    parser.add_argument("latitude", type=float, help="latitude in decimal degrees")
+    parser.add_argument("date", type=parse_date, help="date in YYYY-MM-DD format")
+    args = parser.parse_args()
+
+    qtest = Yallop_qtest(args.longitude, args.latitude, args.date)
+    print(f"q-test value: {qtest:.3f}")
+
+
+if __name__ == "__main__":
+    main()
