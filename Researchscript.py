@@ -3,7 +3,7 @@ from datetime import datetime
 import ephem
 import math
 
-#Any variable with "T" infront of them means Topocentric
+
 
 def parse_date(value):
     try:
@@ -12,6 +12,7 @@ def parse_date(value):
         raise argparse.ArgumentTypeError("date must use YYYY-MM-DD format") from error
     return value
 
+#Any variable with "T" infront of them means Topocentric
 
 def Yallop_qtest(longitude, latitude, date): 
     #Topocentric part
@@ -25,6 +26,10 @@ def Yallop_qtest(longitude, latitude, date):
     moon = ephem.Moon(Person)
 
     SunsetTime = Person.next_setting(sun)
+    if moon.alt < 0: # As moon sometimes sets before the sun between new moon and waxing crescent phase
+        print("(F) Not visible below the Danjon limit"):
+        return 
+    
     MoonsetTime = Person.next_setting(moon, start=SunsetTime)
     BestTime = ephem.Date(SunsetTime + (4/9) * (MoonsetTime - SunsetTime))
     Person.date = BestTime
@@ -72,7 +77,10 @@ def main():
     args = parser.parse_args()
 
     qtest = Yallop_qtest(args.longitude, args.latitude, args.date)
-    print(f"q-test value: {qtest:.3f}")
+    try:
+        print(f"q-test value: {qtest:.3f}")
+    except TypeError:
+        print("q-test value: N/A")
 
 
 if __name__ == "__main__":
