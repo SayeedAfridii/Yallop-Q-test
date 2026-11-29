@@ -25,10 +25,12 @@ def Yallop_qtest(longitude, latitude, date):
     sun = ephem.Sun(Person)
     moon = ephem.Moon(Person)
 
-    SunsetTime = Person.next_setting(sun)
+   SunsetTime = Person.next_setting(sun)
+    Person.date = SunsetTime
+    moon.compute(Person)
     if moon.alt < 0: # As moon sometimes sets before the sun between new moon and waxing crescent phase
-        print("(F) Not visible below the Danjon limit"):
-        return 
+        print("(F) Not visible below the Danjon limit")
+        return
     
     MoonsetTime = Person.next_setting(moon, start=SunsetTime)
     BestTime = ephem.Date(SunsetTime + (4/9) * (MoonsetTime - SunsetTime))
