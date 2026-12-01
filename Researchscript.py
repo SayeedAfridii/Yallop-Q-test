@@ -25,7 +25,7 @@ def Yallop_qtest(longitude, latitude, date):
     sun = ephem.Sun(Person)
     moon = ephem.Moon(Person)
 
-   SunsetTime = Person.next_setting(sun)
+    SunsetTime = Person.next_setting(sun)
     Person.date = SunsetTime
     moon.compute(Person)
     if moon.alt < 0: # As moon sometimes sets before the sun between new moon and waxing crescent phase
