@@ -1,6 +1,4 @@
-from Researchscript.py import parse_date(value)
-from Researchscript.py import Yallop_qtest
-from Researchscript.py import main()
+from Researchscript import Yallop_qtest
 
 import pandas as pd 
 
