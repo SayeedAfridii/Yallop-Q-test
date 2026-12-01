@@ -1,4 +1,4 @@
-id,date,location,lat,lon,result
+id,date,location,latitude,longitude,result
 1,1921-02-08,"Willcox, Arizona (nearest city)",32.2,-110.0,Sighted
 2,1921-02-08,"Monrovia, California (nearest city)",34.2,-118.0,Sighted
 3,1921-02-08,"Monrovia, California (nearest city)",34.2,-118.0,Sighted

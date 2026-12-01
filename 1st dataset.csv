@@ -1,4 +1,4 @@
-date,location,lat,lon,result
+date,location,latitude,longitude,result
 2004-11-12,"Fort Myers, Florida",26.641,-81.872,Sighted
 2004-12-12,"San Diego, California",32.715,-117.1625,Not Sighted
 2005-01-10,"Tampa, Florida",27.9475,-82.45861,Sighted
