@@ -12,6 +12,6 @@ def feeder(value):
 for Dataset in Datasets:
     df = pd.read_csv(Dataset)
     if Dataset == "2nd dataset (evening only).csv":
-        df = df.merge(trace[["id", "includes_Yallop"]], on="id", how="left")
+        df = df.merge(trace[["id","method", "includes_Yallop"]], on="id", how="left")
     df[["qscore", "ARCL"]] = df.apply(feeder, axis=1, result_type="expand")
     df.to_csv(Dataset.replace(".csv", "_evaluated.csv"), index=False)
