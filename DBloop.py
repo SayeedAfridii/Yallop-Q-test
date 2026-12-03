@@ -10,5 +10,5 @@ def feeder(value):
 
 for Dataset in Datasets:
     df = pd.read_csv(Dataset)
-    df["qscore"] = df.apply(feeder, axis = 1)
+    df[["qscore", "ARCL"]] = df.apply(feeder, axis=1, result_type="expand")
     df.to_csv(Dataset.replace(".csv", "_evaluated.csv"), index = False)

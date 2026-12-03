@@ -1,0 +1,510 @@
+id,date,location,latitude,longitude,result
+1,1921-02-08,"Willcox, Arizona (nearest city)",32.2,-110.0,Sighted
+2,1921-02-08,"Monrovia, California (nearest city)",34.2,-118.0,Sighted
+3,1921-02-08,"Monrovia, California (nearest city)",34.2,-118.0,Sighted
+4,1921-02-08,"Flagstaff, Arizona (nearest city)",35.2,-111.7,Sighted
+5,1921-02-08,"Jamaica Plain, Massachusetts (nearest city)",42.3,-71.1,Sighted
+6,1942-12-08,"New York City, New York (nearest city)",40.7,-74.0,Sighted
+7,1942-12-08,"New York City, New York (nearest city)",40.7,-74.0,Sighted
+8,1954-03-05,"Green Bay, Wisconsin (nearest city)",44.5,-88.0,Sighted
+9,1961-01-17,"Lompoc, California (nearest city)",34.0,-121.0,Sighted
+10,1961-01-17,"View Park-Windsor Hills, California (nearest city)",34.0,-118.3,Sighted
+11,1970-04-06,"Green Bay, Wisconsin (nearest city)",44.5,-88.0,Sighted
+12,1970-04-06,"Green Bay, Wisconsin (nearest city)",44.5,-88.0,Sighted
+13,1970-04-06,"Steuben, Maine (nearest city)",44.5,-68.0,Sighted
+14,1970-04-06,"Machias, Washington (nearest city)",48.0,-122.0,Sighted
+15,1970-06-04,"Edinburg, Texas (nearest city)",26.3,-98.2,Sighted
+16,1970-06-04,"Rockport, Texas (nearest city)",28.0,-97.0,Sighted
+17,1971-04-25,"Charleston, Illinois (nearest city)",39.5,-88.2,Sighted
+18,1971-04-25,"Charleston, Illinois (nearest city)",39.5,-88.2,Sighted
+19,1972-03-15,"Inyokern, California (nearest city)",35.5,-118.0,Not Sighted
+20,1972-03-15,"Inyokern, California (nearest city)",35.5,-118.0,Sighted
+21,1972-03-15,"Ridgecrest, California (nearest city)",35.5,-117.6,Sighted
+22,1972-03-15,"Ridgecrest, California (nearest city)",35.5,-117.6,Not Sighted
+23,1973-03-05,"Lynn, Indiana (nearest city)",40.0,-85.0,Sighted
+24,1973-03-05,"Lynn, Indiana (nearest city)",40.0,-85.0,Sighted
+25,1976-12-21,"Saint Augustine, Florida (nearest city)",29.9,-81.3,Sighted
+26,1976-12-21,"Bolinas, California (nearest city)",37.6,-123.0,Sighted
+27,1976-12-21,"Pacifica, California (nearest city)",37.6,-122.5,Sighted
+28,1976-12-21,"Marion, Iowa (nearest city)",42.0,-91.6,Sighted
+29,1976-12-21,"Marion, Iowa (nearest city)",42.0,-91.6,Sighted
+30,1976-12-21,"Holly, Michigan (nearest city)",42.7,-83.6,Sighted
+31,1976-12-21,"Sheboygan, Wisconsin (nearest city)",43.8,-87.7,Sighted
+32,1977-02-18,"Holly, Michigan (nearest city)",42.7,-83.6,Sighted
+33,1977-02-18,"Sheboygan, Wisconsin (nearest city)",43.8,-87.7,Sighted
+34,1977-02-18,"Sheboygan, Wisconsin (nearest city)",43.8,-87.7,Sighted
+36,1978-01-09,"Tierra Verde, Florida (nearest city)",27.7,-82.7,Sighted
+37,1978-01-09,"Tierra Verde, Florida (nearest city)",27.7,-82.7,Sighted
+38,1978-01-09,"New Braunfels, Texas (nearest city)",29.7,-98.1,Sighted
+39,1978-01-09,"Saint Augustine, Florida (nearest city)",29.9,-81.3,Sighted
+40,1978-01-09,"Metairie Terrace, Louisiana (nearest city)",30.0,-90.2,Sighted
+41,1978-01-09,"Metairie Terrace, Louisiana (nearest city)",30.0,-90.2,Sighted
+42,1978-01-09,"Franklinton, Louisiana (nearest city)",30.9,-90.2,Sighted
+43,1978-01-09,"Chamblee, Georgia (nearest city)",33.9,-84.3,Sighted
+44,1978-01-09,"Chamblee, Georgia (nearest city)",33.9,-84.3,Sighted
+45,1978-01-09,"West Columbia, South Carolina (nearest city)",34.0,-81.1,Sighted
+46,1978-01-09,"West Columbia, South Carolina (nearest city)",34.0,-81.1,Sighted
+47,1978-01-09,"Pleasant Garden, North Carolina (nearest city)",36.0,-79.8,Sighted
+48,1978-01-09,"Pleasant Garden, North Carolina (nearest city)",36.0,-79.8,Sighted
+49,1978-01-09,"Seat Pleasant, Maryland (nearest city)",38.9,-76.9,Sighted
+50,1978-01-09,"Seat Pleasant, Maryland (nearest city)",38.9,-76.9,Sighted
+51,1978-01-09,"Des Moines, Iowa (nearest city)",41.6,-93.6,Sighted
+52,1978-01-09,"Chicago, Illinois (nearest city)",41.9,-87.6,Sighted
+53,1978-01-09,"Mount Horeb, Wisconsin (nearest city)",43.0,-89.8,Sighted
+54,1978-01-09,"Mount Horeb, Wisconsin (nearest city)",43.0,-89.8,Sighted
+55,1978-03-09,"Normal, Illinois (nearest city)",40.5,-89.0,Sighted
+56,1978-03-09,"Normal, Illinois (nearest city)",40.5,-89.0,Sighted
+57,1978-03-09,"Nantucket, Massachusetts (nearest city)",40.5,-69.0,Sighted
+58,1978-03-09,"New Haven, Connecticut (nearest city)",41.3,-72.9,Sighted
+59,1978-03-09,"New Haven, Connecticut (nearest city)",41.3,-72.9,Sighted
+60,1978-03-09,"Des Moines, Iowa (nearest city)",41.6,-93.6,Sighted
+61,1978-03-09,"Roessleville, New York (nearest city)",42.7,-73.8,Sighted
+62,1978-03-09,"Roessleville, New York (nearest city)",42.7,-73.8,Sighted
+64,1979-01-28,"Alachua, Florida (nearest city)",29.7,-82.4,Sighted
+65,1979-01-28,"Alachua, Florida (nearest city)",29.7,-82.4,Sighted
+66,1979-01-28,"Saint Augustine, Florida (nearest city)",29.9,-81.3,Sighted
+67,1979-01-28,"San Francisco, California (nearest city)",37.8,-122.4,Sighted
+68,1979-01-28,"San Francisco, California (nearest city)",37.8,-122.4,Sighted
+69,1979-01-28,"Velda Village, Missouri (nearest city)",38.7,-90.3,Sighted
+70,1979-01-28,"Velda Village, Missouri (nearest city)",38.7,-90.3,Not Sighted
+71,1979-01-28,"Ames, Iowa (nearest city)",42.0,-93.6,Sighted
+72,1979-01-28,"Hiawatha, Iowa (nearest city)",42.0,-91.7,Sighted
+73,1979-01-28,"Seattle, Washington (nearest city)",47.6,-122.3,Sighted
+74,1979-01-28,"Seattle, Washington (nearest city)",47.6,-122.3,Sighted
+75,1980-07-13,"West Tisbury, Massachusetts (nearest city)",41.4,-70.7,Sighted
+76,1980-07-14,"West Tisbury, Massachusetts (nearest city)",41.4,-70.7,Sighted
+78,1982-04-24,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+80,1983-11-05,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+81,1983-12-05,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+82,1984-01-03,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+83,1984-01-03,"London, Kentucky (nearest city)",37.2,-84.1,Not Sighted
+84,1984-03-03,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+85,1984-03-03,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+86,1984-05-01,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+87,1984-05-01,"London, Kentucky (nearest city)",37.2,-84.1,Not Sighted
+88,1984-11-23,"Lawrenceville, Georgia (nearest city)",34.0,-84.0,Sighted
+89,1984-11-23,"Forest Acres, South Carolina (nearest city)",34.0,-81.0,Sighted
+90,1985-04-20,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+91,1985-04-20,"London, Kentucky (nearest city)",37.2,-84.1,Not Sighted
+92,1986-10-05,"Central Islip, New York (nearest city)",40.8,-73.2,Sighted
+93,1986-12-31,"Langley Park, Maryland (nearest city)",39.0,-77.0,Sighted
+94,1986-12-31,"Langley Park, Maryland (nearest city)",39.0,-77.0,Not Sighted
+96,1987-04-28,"Tice, Florida (nearest city)",26.7,-81.8,Sighted
+97,1987-04-28,"Tice, Florida (nearest city)",26.7,-81.8,Sighted
+98,1987-04-28,"Moore Haven, Florida (nearest city)",26.7,-81.1,Sighted
+99,1987-04-28,"Egypt Lake-Leto, Florida (nearest city)",28.0,-82.5,Not Sighted
+100,1987-04-28,"New Orleans, Louisiana (nearest city)",30.0,-90.1,Sighted
+101,1987-04-28,"Austin, Texas (nearest city)",30.3,-97.7,Sighted
+102,1987-04-28,"Fort Davis, Texas (nearest city)",30.6,-104.0,Sighted
+103,1987-04-28,"Fort Davis, Texas (nearest city)",30.6,-104.0,Sighted
+104,1987-04-28,"Coaling, Alabama (nearest city)",33.0,-87.4,Not Sighted
+105,1987-04-28,"Hapeville, Georgia (nearest city)",33.7,-84.4,Not Sighted
+106,1987-04-28,"Boone, North Carolina (nearest city)",36.2,-81.7,Not Sighted
+107,1987-04-28,"Boone, North Carolina (nearest city)",36.2,-81.7,Sighted
+108,1987-04-28,"Boone, North Carolina (nearest city)",36.2,-81.7,Sighted
+109,1987-04-28,"Live Oak, California (nearest city)",37.0,-122.0,Sighted
+110,1987-04-28,"Arlington, Virginia (nearest city)",38.9,-77.1,Not Sighted
+111,1987-04-28,"Arlington, Virginia (nearest city)",38.9,-77.1,Sighted
+112,1987-04-28,"Arlington, Virginia (nearest city)",38.9,-77.1,Not Sighted
+113,1987-04-28,"Arlington, Virginia (nearest city)",38.9,-77.1,Sighted
+114,1987-04-28,"Washington, D.C., Washington, D.C. (nearest city)",38.9,-77.0,Sighted
+115,1987-04-28,"Washington, D.C., Washington, D.C. (nearest city)",38.9,-77.0,Sighted
+116,1987-04-28,"West Valley City, Utah (nearest city)",40.7,-112.0,Sighted
+117,1987-04-28,"Centerfield, Utah (nearest city)",40.7,-111.9,Sighted
+118,1987-04-28,"Watseka, Illinois (nearest city)",40.8,-87.7,Not Sighted
+119,1987-04-28,"Windsor Heights, Iowa (nearest city)",41.6,-93.7,Not Sighted
+120,1987-04-28,"East Lansing, Michigan (nearest city)",42.7,-84.5,Sighted
+121,1987-04-28,"East Lansing, Michigan (nearest city)",42.7,-84.5,Sighted
+122,1987-05-28,"Evergreen, Colorado (nearest city)",39.2,-105.5,Sighted
+123,1987-05-29,"Evergreen, Colorado (nearest city)",39.2,-105.5,Sighted
+124,1987-06-26,"Rocksprings, Texas (nearest city)",30.0,-100.0,Not Sighted
+125,1987-06-26,"Rocksprings, Texas (nearest city)",30.0,-100.0,Sighted
+126,1987-06-26,"Buckeye, Arizona (nearest city)",33.5,-113.0,Sighted
+127,1987-06-26,"Phoenix, Arizona (nearest city)",33.5,-112.1,Sighted
+128,1987-06-26,"Paradise Valley, Arizona (nearest city)",33.5,-112.0,Sighted
+129,1987-06-26,"Live Oak, California (nearest city)",37.0,-122.0,Sighted
+130,1987-06-26,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+131,1987-06-26,"Twin Lakes, Colorado (nearest city)",39.8,-105.0,Not Sighted
+132,1987-06-26,"West Valley City, Utah (nearest city)",40.7,-112.0,Sighted
+133,1987-06-26,"Centerfield, Utah (nearest city)",40.7,-111.9,Sighted
+134,1987-06-26,"Centerfield, Utah (nearest city)",40.7,-111.9,Sighted
+135,1987-06-26,"East Lansing, Michigan (nearest city)",42.7,-84.5,Sighted
+136,1987-06-26,"East Lansing, Michigan (nearest city)",42.7,-84.5,Sighted
+137,1987-09-23,"London, Kentucky (nearest city)",37.2,-84.1,Not Sighted
+138,1988-01-19,"South Tucson, Arizona (nearest city)",32.2,-111.0,Sighted
+139,1988-01-19,"South Tucson, Arizona (nearest city)",32.2,-111.0,Not Sighted
+140,1988-04-16,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+141,1988-04-16,"London, Kentucky (nearest city)",37.2,-84.1,Not Sighted
+144,1988-06-14,"London, Kentucky (nearest city)",37.2,-84.1,Sighted
+145,1988-06-14,"London, Kentucky (nearest city)",37.2,-84.1,Not Sighted
+147,1989-04-06,"Socorro, New Mexico (nearest city)",34.0,-107.2,Sighted
+148,1989-05-05,"Lexington, Texas (nearest city)",30.3,-97.0,Sighted
+149,1989-05-05,"Silverthorne, Colorado (nearest city)",39.7,-106.0,Sighted
+150,1989-05-05,"Idaho Springs, Colorado (nearest city)",39.7,-105.5,Sighted
+151,1989-05-05,"Grand Ledge, Michigan (nearest city)",42.7,-84.8,Sighted
+152,1989-05-05,"Grand Ledge, Michigan (nearest city)",42.7,-84.8,Not Sighted
+153,1989-05-05,"Grand Rapids, Michigan (nearest city)",43.0,-85.7,Sighted
+155,1989-07-04,"East Foothills, California (nearest city)",37.4,-121.6,Sighted
+156,1989-07-05,"East Foothills, California (nearest city)",37.4,-121.6,Sighted
+157,1989-10-02,"Navajo, New Mexico (nearest city)",36.1,-108.8,Sighted
+158,1989-10-03,"Pahrump, Nevada (nearest city)",36.1,-116.0,Sighted
+159,1990-02-25,"Gatlinburg, Tennessee (nearest city)",35.6,-83.5,Sighted
+160,1990-02-25,"Gatlinburg, Tennessee (nearest city)",35.6,-83.5,Sighted
+161,1990-02-25,"Gatlinburg, Tennessee (nearest city)",35.6,-83.5,Not Sighted
+163,1990-04-25,"Tracy, California (nearest city)",37.7,-121.5,Sighted
+164,1990-04-25,"Hillside Lake, New York (nearest city)",41.6,-73.7,Sighted
+165,1990-04-25,"Hillside Lake, New York (nearest city)",41.6,-73.7,Sighted
+167,1990-05-24,"Tubac, Arizona (nearest city)",31.6,-111.0,Sighted
+168,1990-05-24,"Huachuca City, Arizona (nearest city)",31.6,-110.5,Sighted
+169,1990-05-24,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+170,1990-05-24,"Tortolita, Arizona (nearest city)",32.4,-111.0,Not Sighted
+171,1990-05-24,"Altadena, California (nearest city)",34.2,-118.1,Sighted
+172,1990-05-24,"Altadena, California (nearest city)",34.2,-118.1,Sighted
+173,1990-05-24,"Monrovia, California (nearest city)",34.2,-118.0,Sighted
+174,1990-05-24,"Monrovia, California (nearest city)",34.2,-118.0,Sighted
+175,1990-05-24,"Gatlinburg, Tennessee (nearest city)",35.6,-83.5,Sighted
+176,1990-11-19,"Glenn Dale, Maryland (nearest city)",39.0,-76.8,Sighted
+177,1990-12-18,"Glenn Dale, Maryland (nearest city)",39.0,-76.8,Sighted
+178,1991-03-16,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+179,1991-03-17,"Glenn Dale, Maryland (nearest city)",39.0,-76.8,Sighted
+180,1991-05-15,"Glenn Dale, Maryland (nearest city)",39.0,-76.8,Sighted
+181,1991-05-16,"Williamsburg, Ohio (nearest city)",39.0,-84.0,Sighted
+182,1992-03-05,"Glenn Dale, Maryland (nearest city)",39.0,-76.8,Sighted
+183,1995-01-01,"La Luz, New Mexico (nearest city)",33.0,-106.0,Sighted
+185,1996-01-20,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+186,1996-01-20,"Gila Bend, Arizona (nearest city)",32.8,-113.2,Sighted
+187,1996-01-20,"Hollywood, California (nearest city)",34.1,-118.3,Sighted
+188,1996-01-20,"Hollywood, California (nearest city)",34.1,-118.3,Not Sighted
+189,1996-01-20,"Mayflower Village, California (nearest city)",34.1,-118.0,Sighted
+190,1996-01-21,"Oro Valley, Arizona (nearest city)",32.42,-110.95,Sighted
+192,1998-01-28,"Houston, Texas (nearest city)",29.8,-95.4,Sighted
+193,1998-01-28,"Altadena, California (nearest city)",34.2,-118.1,Sighted
+194,1999-09-10,"Forest Heights, Maryland (nearest city)",38.8,-77.0,Sighted
+195,2000-10-27,"North Springfield, Virginia (nearest city)",38.8,-77.2,Not Sighted
+196,2000-11-26,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+197,2000-12-26,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+198,2001-01-25,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+199,2001-01-25,"Dayton, New Jersey (nearest city)",40.4,-74.5,Sighted
+200,2001-01-25,"Strathmore, New Jersey (nearest city)",40.4,-74.2,Sighted
+201,2001-01-25,"Guttenberg, New Jersey (nearest city)",40.8,-74.0,Sighted
+202,2001-01-25,"Guttenberg, New Jersey (nearest city)",40.8,-74.0,Sighted
+203,2001-03-26,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+204,2001-05-23,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+205,2001-07-21,"Carefree, Arizona (nearest city)",33.73,-111.93,Sighted
+206,2001-08-19,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+207,2001-08-19,"La Mirada, California (nearest city)",33.9,-118.0,Sighted
+208,2001-09-17,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+209,2001-10-17,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+210,2001-11-15,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Not Sighted
+211,2001-11-15,"Bardonia, New York (nearest city)",41.1,-74.0,Not Sighted
+213,2001-12-15,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+214,2002-01-14,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+215,2002-02-12,"Tortolita, Arizona (nearest city)",32.4,-111.0,Not Sighted
+216,2002-03-14,"Tucson Estates, Arizona (nearest city)",32.22,-111.1,Sighted
+217,2002-03-14,"Tucson Estates, Arizona (nearest city)",32.22,-111.1,Sighted
+218,2002-04-13,"Sunshine Ranches, Florida (nearest city)",26.0,-80.3,Sighted
+219,2002-04-13,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+220,2002-04-13,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+221,2002-05-13,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+223,2002-06-11,"Flowing Wells, Arizona (nearest city)",32.29,-111.05,Sighted
+224,2002-06-11,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+225,2002-10-06,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+226,2002-11-05,"Sunshine Ranches, Florida (nearest city)",26.0,-80.3,Sighted
+227,2002-11-05,"Sunshine Ranches, Florida (nearest city)",26.0,-80.3,Not Sighted
+228,2002-11-05,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+229,2003-01-03,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+230,2003-01-03,"La Mirada, California (nearest city)",33.9,-118.0,Sighted
+231,2003-04-02,"Signal Hill, California (nearest city)",33.8,-118.2,Sighted
+232,2003-04-02,"Stanton, California (nearest city)",33.8,-118.0,Sighted
+233,2003-04-02,"Airway Heights, Washington (nearest city)",47.6,-117.6,Sighted
+234,2003-05-31,"Sunshine Ranches, Florida (nearest city)",26.0,-80.3,Not Sighted
+235,2003-09-26,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+236,2003-09-26,"Benson, Utah (nearest city)",41.8,-112.0,Sighted
+237,2003-09-26,"Hyde Park, Utah (nearest city)",41.8,-111.8,Sighted
+238,2003-10-25,"Albany, Oregon (nearest city)",44.6,-123.1,Not Sighted
+239,2003-11-24,"Brigham City, Utah (nearest city)",41.5,-112.0,Sighted
+240,2003-11-24,"Spokane, Washington (nearest city)",47.6,-117.5,Not Sighted
+241,2004-01-22,"Happy Camp, California (nearest city)",41.8,-123.1,Sighted
+242,2004-01-22,"Yreka, California (nearest city)",41.8,-123.0,Sighted
+243,2004-03-21,"La Mirada, California (nearest city)",33.9,-118.0,Sighted
+244,2004-03-21,"Glade Spring, Virginia (nearest city)",36.8,-81.8,Sighted
+245,2004-04-19,"Tortolita, Arizona (nearest city)",32.4,-111.0,Not Sighted
+246,2004-05-19,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+247,2004-06-18,"Glade Spring, Virginia (nearest city)",36.8,-81.8,Sighted
+248,2004-06-18,"Davenport, Washington (nearest city)",47.6,-118.0,Sighted
+249,2004-06-18,"Airway Heights, Washington (nearest city)",47.6,-117.6,Sighted
+251,2004-09-14,"Catalina Foothills, Arizona (nearest city)",32.4,-110.8,Not Sighted
+253,2004-10-14,"Miami, Florida (nearest city)",25.8,-80.2,Not Sighted
+254,2004-10-14,"Tucson Estates, Arizona (nearest city)",32.2,-111.1,Sighted
+255,2004-10-14,"La Mirada, California (nearest city)",33.9,-118.0,Not Sighted
+256,2004-10-14,"South Pasadena, California (nearest city)",34.1,-118.2,Not Sighted
+257,2004-10-14,"Albany, Oregon (nearest city)",44.6,-123.1,Not Sighted
+258,2004-11-13,"Glade Spring, Virginia (nearest city)",36.8,-81.8,Sighted
+260,2004-12-12,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted
+261,2004-12-12,"Tanque Verde, Arizona (nearest city)",32.4,-110.7,Sighted
+262,2005-01-10,"Sunshine Ranches, Florida (nearest city)",26.0,-80.3,Not Sighted
+263,2005-03-10,"Oro Valley, Arizona (nearest city)",32.42,-110.95,Sighted
+264,2005-05-08,"Oro Valley, Arizona (nearest city)",32.42,-110.95,Sighted
+266,2009-12-16,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+267,2009-12-17,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+268,2009-12-17,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+269,2010-01-15,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+271,2010-02-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+272,2010-02-15,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+273,2010-03-16,"Gainesville, Florida (nearest city)",29.65,-82.32,Sighted
+274,2010-03-16,"Buchanan, Michigan (nearest city)",41.83,-86.36,Sighted
+275,2010-04-14,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+276,2010-04-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+277,2010-04-15,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+278,2010-04-15,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+280,2010-05-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+282,2010-06-12,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+283,2010-06-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+284,2010-06-13,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+285,2010-07-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+286,2010-08-10,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+287,2010-08-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+288,2010-08-11,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+289,2010-09-09,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+290,2010-09-09,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+291,2010-09-09,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+292,2010-10-08,"Clearwater, Florida (nearest city)",27.97,-82.8,Sighted
+293,2010-10-08,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+294,2010-10-08,"Blacksburg, Virginia (nearest city)",37.24,-80.43,Sighted
+295,2010-10-09,"Hampden Sydney, Virginia (nearest city)",37.12,-78.49,Sighted
+296,2010-11-06,"Blacksburg, Virginia (nearest city)",37.24,-80.43,Not Sighted
+297,2010-11-07,"Blacksburg, Virginia (nearest city)",37.24,-80.43,Sighted
+298,2010-12-06,"Roanoke, Virginia (nearest city)",37.27,-79.94,Not Sighted
+299,2010-12-07,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+301,2011-01-04,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+302,2011-01-05,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+304,2011-02-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+305,2011-02-03,"Avoca, Pennsylvania (nearest city)",41.34,-75.73,Not Sighted
+306,2011-02-04,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+307,2011-03-05,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+308,2011-03-05,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+310,2011-04-04,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+312,2011-05-03,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+313,2011-05-03,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+314,2011-05-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+315,2011-05-04,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+316,2011-06-02,"Gainesville, Florida (nearest city)",29.65,-82.32,Sighted
+317,2011-06-02,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+318,2011-06-02,"Avoca, Pennsylvania (nearest city)",41.34,-75.73,Not Sighted
+319,2011-06-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+320,2011-07-01,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+321,2011-07-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+322,2011-07-02,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+323,2011-07-02,"Avoca, Pennsylvania (nearest city)",41.34,-75.73,Sighted
+324,2011-07-31,"Houston, Texas (nearest city)",29.76,-95.37,Not Sighted
+325,2011-07-31,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+326,2011-07-31,"Loma Linda, California (nearest city)",34.08,-117.25,Sighted
+327,2011-07-31,"Freehold, New Jersey (nearest city)",40.26,-74.28,Not Sighted
+328,2011-08-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+329,2011-08-29,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+330,2011-08-30,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+331,2011-08-30,"Avoca, Pennsylvania (nearest city)",41.34,-75.73,Sighted
+332,2011-09-28,"Gainesville, Florida (nearest city)",29.65,-82.32,Sighted
+333,2011-09-28,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+335,2011-10-27,"Gainesville, Florida (nearest city)",29.65,-82.32,Sighted
+336,2011-10-27,"Roanoke, Virginia (nearest city)",37.27,-79.94,Not Sighted
+337,2011-11-25,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+338,2011-11-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+339,2011-11-26,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+340,2011-12-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+341,2012-01-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+342,2012-01-24,"Roanoke, Virginia (nearest city)",37.27,-79.94,Sighted
+344,2012-02-22,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+345,2012-02-22,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+346,2012-03-22,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+347,2012-03-23,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+348,2012-03-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+349,2012-04-21,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+350,2012-04-22,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+351,2012-05-21,"Cornville, Arizona (nearest city)",34.74,-111.91,Sighted
+352,2012-05-21,"Harrisonburg, Virginia (nearest city)",38.45,-78.87,Not Sighted
+354,2012-06-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+356,2012-07-19,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+357,2012-07-19,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+358,2012-07-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+359,2012-08-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+360,2012-09-16,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+361,2012-10-16,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+363,2012-11-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+364,2012-11-15,"Christiansburg, Virginia (nearest city)",37.13,-80.41,Sighted
+365,2012-12-13,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+366,2012-12-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+367,2013-01-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+368,2013-02-10,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+369,2013-02-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+370,2013-02-11,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+372,2013-03-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+373,2013-05-10,"Houston, Texas (nearest city)",29.76,-95.37,Not Sighted
+374,2013-05-11,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+375,2013-06-09,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+376,2013-06-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+377,2013-07-08,"San Diego, California (nearest city)",32.72,-117.16,Not Sighted
+378,2013-07-08,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+379,2013-07-09,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+380,2013-07-10,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+381,2013-07-10,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+382,2013-07-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+383,2013-07-11,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+385,2013-08-07,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+386,2013-08-07,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+387,2013-09-06,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+389,2013-10-05,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+390,2013-10-06,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+391,2013-11-03,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+392,2013-11-04,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+393,2013-12-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+394,2014-01-01,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+395,2014-01-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+397,2014-01-31,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+398,2014-03-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+399,2014-03-31,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+400,2014-03-31,"Richmond, Virginia (nearest city)",37.53,-77.48,Sighted
+401,2014-04-29,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+402,2014-04-29,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+403,2014-04-30,"Avoca, Pennsylvania (nearest city)",41.34,-75.73,Sighted
+404,2014-05-29,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+406,2014-06-27,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+407,2014-06-28,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+408,2014-07-27,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+409,2014-07-28,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+410,2014-08-26,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+411,2014-08-27,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+412,2014-09-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+413,2014-10-24,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+414,2014-10-25,"Sugar Land, Texas (nearest city)",29.62,-95.63,Sighted
+415,2014-10-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+416,2014-11-22,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+417,2014-11-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+418,2014-12-22,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+420,2015-01-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+421,2015-01-21,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+423,2015-02-19,"Christiansburg, Virginia (nearest city)",37.13,-80.41,Sighted
+424,2015-03-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+425,2015-03-21,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+426,2015-05-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+427,2015-05-19,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+428,2015-06-17,"Wildomar, California (nearest city)",33.59,-117.24,Sighted
+429,2015-07-16,"Palos Verdes Estates, California (nearest city)",33.79,-118.4,Not Sighted
+430,2015-07-16,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+431,2015-07-17,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+432,2015-08-15,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+433,2015-08-16,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+435,2015-09-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+436,2015-10-13,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+437,2015-10-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+438,2015-11-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+439,2015-12-11,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+440,2015-12-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+441,2016-01-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+442,2016-01-11,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+443,2016-03-09,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+444,2016-04-08,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+445,2016-05-07,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+446,2016-06-05,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+447,2016-06-05,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+448,2016-06-06,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+449,2016-07-05,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+450,2016-08-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+451,2016-09-02,"Wildomar, California (nearest city)",33.59,-117.24,Sighted
+452,2016-09-02,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+453,2016-10-01,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted
+454,2016-10-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+455,2016-10-02,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+456,2016-10-31,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+457,2016-11-29,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+458,2016-11-30,"Wildomar, California (nearest city)",33.59,-117.24,Sighted
+459,2016-12-30,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+460,2017-01-28,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+461,2017-02-27,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+462,2017-04-26,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted
+463,2017-04-27,"Blacksburg, Virginia (nearest city)",37.23,-80.43,Sighted
+464,2017-05-26,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+466,2017-06-24,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+467,2017-06-24,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+468,2017-06-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+469,2017-08-22,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+470,2017-08-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+472,2017-09-20,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+473,2017-09-21,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+475,2017-10-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+477,2017-11-19,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+478,2017-12-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+479,2017-12-19,"Christiansburg, Virginia (nearest city)",37.13,-80.41,Sighted
+480,2018-01-17,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+481,2018-01-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+482,2018-01-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+483,2018-03-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+484,2018-03-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+485,2018-04-16,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+486,2018-05-15,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+487,2018-05-15,"Fayetteville, Arkansas (nearest city)",36.06,-94.16,Not Sighted
+488,2018-06-14,"Fayetteville, Arkansas (nearest city)",36.06,-94.16,Sighted
+489,2018-06-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+490,2018-07-13,"Fayetteville, Arkansas (nearest city)",36.06,-94.16,Not Sighted
+491,2018-07-13,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+492,2018-07-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+493,2018-08-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+494,2018-09-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+495,2018-11-07,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+496,2019-01-06,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+497,2019-01-07,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+498,2019-02-05,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+500,2019-03-07,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+501,2019-04-06,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+502,2019-05-05,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+503,2019-06-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+504,2019-06-04,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+505,2019-07-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+506,2019-08-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+507,2019-08-02,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+508,2019-08-30,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+509,2019-08-31,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+510,2019-08-31,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+511,2019-09-29,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+512,2019-10-28,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+514,2019-11-27,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+515,2019-12-27,"Christiansburg, Virginia (nearest city)",37.13,-80.41,Sighted
+516,2020-01-26,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+517,2020-03-24,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+518,2020-03-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+519,2020-04-23,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+520,2020-04-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+521,2020-04-24,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+522,2020-05-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+523,2020-06-21,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+524,2020-06-21,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+525,2020-06-22,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+527,2020-07-21,"Christiansburg, Virginia (nearest city)",37.13,-80.41,Not Sighted
+528,2020-07-21,"Boston, Massachusetts (nearest city)",42.36,-71.06,Sighted
+531,2020-08-19,"Oro Valley, Arizona (nearest city)",32.39,-110.97,Sighted
+532,2020-08-19,"Oakham, Massachusetts (nearest city)",42.38,-72.03,Sighted
+533,2020-08-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+534,2020-09-17,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+535,2020-09-17,"Oakham, Massachusetts (nearest city)",42.38,-72.03,Not Sighted
+536,2020-09-18,"Oakham, Massachusetts (nearest city)",42.38,-72.03,Sighted
+540,2020-10-17,"Christiansburg, Virginia (nearest city)",37.13,-80.41,Not Sighted
+541,2020-10-17,"Oakham, Massachusetts (nearest city)",42.38,-72.03,Sighted
+542,2020-10-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+544,2020-11-16,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+546,2020-12-15,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+547,2020-12-15,"Boston, Massachusetts (nearest city)",42.36,-71.06,Sighted
+548,2021-01-13,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted
+549,2021-01-13,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+550,2021-01-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+551,2021-02-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+552,2021-02-12,"Boston, Massachusetts (nearest city)",42.36,-71.06,Not Sighted
+554,2021-03-14,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+555,2021-03-14,"Boston, Massachusetts (nearest city)",42.36,-71.06,Sighted
+558,2021-04-12,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted
+559,2021-04-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+560,2021-04-12,"Boston, Massachusetts (nearest city)",42.36,-71.06,Not Sighted
+561,2021-04-13,"Boston, Massachusetts (nearest city)",42.36,-71.06,Sighted
+563,2021-05-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted
+564,2021-05-12,"Boston, Massachusetts (nearest city)",42.36,-71.06,Sighted
+567,2021-07-10,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted
+568,2021-07-11,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Sighted

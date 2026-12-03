@@ -30,7 +30,7 @@ def Yallop_qtest(longitude, latitude, date):
     moon.compute(Person)
     if moon.alt < 0: # As moon sometimes sets before the sun between new moon and waxing crescent phase
         print("(F) Not visible below the Danjon limit")
-        return
+        return None, None
     
     MoonsetTime = Person.next_setting(moon, start=SunsetTime)
     BestTime = ephem.Date(SunsetTime + (4/9) * (MoonsetTime - SunsetTime))
@@ -66,7 +66,7 @@ def Yallop_qtest(longitude, latitude, date):
     elif qtest<-0.293:
         print("(F) Not visible below the Danjon limit")
 
-    return qtest
+    return qtest, math.degrees(ARCL)
 
 
 def main():
@@ -78,11 +78,13 @@ def main():
     parser.add_argument("date", type=parse_date, help="date in YYYY-MM-DD format")
     args = parser.parse_args()
 
-    qtest = Yallop_qtest(args.longitude, args.latitude, args.date)
-    try:
-        print(f"q-test value: {qtest:.3f}")
-    except TypeError:
+    qtest, arcl = Yallop_qtest(args.longitude, args.latitude, args.date)
+    if qtest is None:
         print("q-test value: N/A")
+        print("ARCL: N/A")
+    else:
+        print(f"q-test value: {qtest:.3f}")
+        print(f"ARCL: {arcl:.3f} degrees")
 
 
 if __name__ == "__main__":
