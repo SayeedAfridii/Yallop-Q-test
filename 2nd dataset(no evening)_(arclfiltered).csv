@@ -1,0 +1,37 @@
+id,date,location,latitude,longitude,result,method,qscore,ARCL
+82,1984-01-03,"London, Kentucky (nearest city)",37.2,-84.1,Sighted,OA,-0.5640748796679494,8.732172012329102
+90,1985-04-20,"London, Kentucky (nearest city)",37.2,-84.1,Sighted,OA,-0.2858312002671452,8.68105697631836
+140,1988-04-16,"London, Kentucky (nearest city)",37.2,-84.1,Sighted,OA,-0.3295946363106995,7.710754871368408
+144,1988-06-14,"London, Kentucky (nearest city)",37.2,-84.1,Sighted,OA,-0.13982578593997222,9.326273918151855
+189,1996-01-20,"Mayflower Village, California (nearest city)",34.1,-118.0,Sighted,OA,-0.18428500157383568,8.88608455657959
+195,2000-10-27,"North Springfield, Virginia (nearest city)",38.8,-77.2,Not Sighted,NE,-0.2949587004509375,8.687891006469727
+211,2001-11-15,"Bardonia, New York (nearest city)",41.1,-74.0,Not Sighted,NE,-0.4432719269499302,8.424230575561523
+215,2002-02-12,"Tortolita, Arizona (nearest city)",32.4,-111.0,Not Sighted,NE,-0.38405640182672274,9.30091381072998
+225,2002-10-06,"Tortolita, Arizona (nearest city)",32.4,-111.0,Sighted,OA,-0.260529722260667,9.163969039916992
+262,2005-01-10,"Sunshine Ranches, Florida (nearest city)",26.0,-80.3,Not Sighted,NE,-0.6163848642523858,8.201905250549316
+264,2005-05-08,"Oro Valley, Arizona (nearest city)",32.42,-110.95,Sighted,OA,-0.13282278028687244,9.266322135925293
+275,2010-04-14,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted,NE,-0.32924297563243343,8.239551544189453
+282,2010-06-12,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted,NE,-0.30385528339043144,8.609260559082031
+283,2010-06-12,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.44159417698750286,7.61687707901001
+312,2011-05-03,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted,NE,-0.12950904618918405,9.311286926269531
+314,2011-05-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.20730340199842773,8.710440635681152
+321,2011-07-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.6624327971286075,8.606160163879395
+338,2011-11-25,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.46195847872435036,9.287505149841309
+341,2012-01-23,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.16543957464241857,9.005584716796875
+349,2012-04-21,"South Tucson, Arizona (nearest city)",32.22,-110.97,Sighted,OA,-0.19150215999351056,8.83002758026123
+365,2012-12-13,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.2668087245666341,8.619828224182129
+378,2013-07-08,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.8943888599079257,9.301280975341797
+394,2014-01-01,"Fort Davis, Texas (nearest city)",30.68,-104.02,Sighted,OA,-0.12989798679782077,9.227717399597168
+395,2014-01-01,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.24545598856758505,8.289854049682617
+424,2015-03-20,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.2571623684136631,8.366331100463867
+439,2015-12-11,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted,NE,-0.23538540114116682,8.439566612243652
+462,2017-04-26,"Fort Davis, Texas (nearest city)",30.68,-104.02,Not Sighted,NE,-0.39623809330478316,9.266871452331543
+478,2017-12-18,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.3299902838217693,7.919281482696534
+480,2018-01-17,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.19733693476613662,9.341632843017578
+487,2018-05-15,"Fayetteville, Arkansas (nearest city)",36.06,-94.16,Not Sighted,NE,-0.5675266483920085,8.963507652282715
+503,2019-06-03,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.57397304710922,8.218438148498535
+508,2019-08-30,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.27009488275878546,9.18002986907959
+517,2020-03-24,"South Tucson, Arizona (nearest city)",32.22,-110.97,Not Sighted,NE,-0.4199517649188243,8.895540237426758
+524,2020-06-21,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.32164889052180834,9.281356811523438
+534,2020-09-17,"Blacksburg, Virginia (nearest city)",37.23,-80.41,Not Sighted,NE,-0.2612161337315574,8.95217227935791
+535,2020-09-17,"Oakham, Massachusetts (nearest city)",42.38,-72.03,Not Sighted,NE,-0.3207982198350098,8.693329811096191
